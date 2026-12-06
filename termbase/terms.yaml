@@ -521,11 +521,26 @@ terms:
     en: {full: "acting party", definition: "The party who does an act on an application file, recorded apart from the party whose file it is."}
     fr: {full: "partie agissante", definition: "Partie qui fait un acte sur un dossier de demande, consignée séparément de la partie à qui appartient le dossier."}
     source: {name: "FPSOT applications specification, APP-071; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-applications", checked: "2026-11-26"}
+  - id: adjustment
+    kind: term
+    en: {full: "adjustment", definition: "A coded need of a person for an appointment, such as an interpreter or a step-free room, that the booking takes as a resource."}
+    fr: {full: "accommodement", definition: "Besoin codé d’une personne pour un rendez-vous, comme un interprète ou une salle sans marche, que le rendez-vous prend comme ressource."}
+    source: {name: "Politique L'accès aux documents et aux services offerts au public pour les personnes handicapées (accommodement raisonnable); French form approved by the lead on 2026-12-05", url: "https://www.quebec.ca/gouvernement/ministeres-organismes/office-personnes-handicapees/publications/mise-en-oeuvre-politique-acces-documents-services", checked: "2026-11-28"}
+  - id: admission-token
+    kind: term
+    en: {full: "admission token", definition: "A signed, expiring token that a virtual waiting room gives to admit one booking session, with no personal data."}
+    fr: {full: "jeton d’admission", definition: "Jeton signé et à durée limitée qu’une salle d’attente virtuelle remet pour admettre une session de réservation, sans renseignement personnel."}
+    source: {name: "FPSOT appointments specification, APT-063; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: algorithmic-impact-assessment
     kind: term
     en: {full: "Algorithmic Impact Assessment", definition: "The questionnaire of the Government of Canada that scores an automated decision system and gives its impact level."}
     fr: {full: "Évaluation de l'incidence algorithmique", definition: "Questionnaire du gouvernement du Canada qui note un système décisionnel automatisé et en donne le niveau d'incidence."}
     source: {name: "Treasury Board of Canada Secretariat, Algorithmic Impact Assessment tool, French version to confirm", url: "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/algorithmic-impact-assessment.html", checked: "2026-11-15"}
+  - id: anti-starvation-rule
+    kind: term
+    en: {full: "anti-starvation rule", definition: "The rule of a queue by which, after a stated count of calls out of arrival order, the next call takes the longest wait."}
+    fr: {full: "règle contre l’attente indéfinie", definition: "Règle d’une file d’attente selon laquelle, après un nombre déclaré d’appels hors de l’ordre d’arrivée, l’appel suivant prend l’attente la plus longue."}
+    source: {name: "FPSOT appointments specification, APT-054; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: applicant
     kind: term
     en: {full: "applicant", definition: "The party that an application is about and that applies, alone or through a representative."}
@@ -541,6 +556,11 @@ terms:
     en: {full: "application file", definition: "The record of one application from its first draft to its end, with its states, its versions and the acts on it, whatever its channel."}
     fr: {full: "dossier de demande", definition: "Donnée d’une demande, de son premier brouillon jusqu’à sa fin, avec ses états, ses versions et les actes faits sur elle, quel que soit son canal."}
     source: {name: "FPSOT applications specification, APP-030; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-applications", checked: "2026-11-26"}
+  - id: appointment
+    kind: term
+    en: {full: "appointment", definition: "A time and a place, or a channel, at which a public body agrees to serve one person for one service."}
+    fr: {full: "rendez-vous", definition: "Moment et lieu, ou canal, auxquels un organisme public convient de servir une personne pour un service."}
+    source: {name: "Grand dictionnaire terminologique, fiche 8352709", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8352709", checked: "2026-11-28"}
   - id: asset
     kind: term
     en: {full: "asset", definition: "A thing that a register identifies, such as a vessel, a vehicle, a drone or a firearm."}
@@ -556,11 +576,26 @@ terms:
     en: {full: "beneficial owner", definition: "A person who in the end owns or controls a business, as a register of beneficial owners records them."}
     fr: {full: "bénéficiaire effectif", definition: "Personne qui, au bout du compte, possède ou contrôle une entreprise, telle qu’un registre des bénéficiaires l’inscrit."}
     source: {name: "French law uses bénéficiaire effectif; Québec uses bénéficiaire ultime. Both to confirm", url: "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/demarrer-entreprise/immatriculer-constituer-entreprise/nouvelles-obligations-transparence", checked: "2026-11-18"}
+  - id: booking
+    kind: term
+    en: {full: "booking", definition: "The record of one appointment, from the hold or the booking to its outcome, with its reference, its time, its zone and its states."}
+    fr: {full: "rendez-vous", definition: "Donnée d’un rendez-vous, de la retenue ou de la réservation jusqu’à son résultat, avec son numéro, son heure, son fuseau et ses états."}
+    source: {name: "FPSOT appointments specification, APT-035; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: branch
     kind: term
     en: {full: "branch", definition: "A separate line of development in a repository that can later be merged back."}
     fr: {full: "branche", definition: "Ligne de développement distincte dans un dépôt, qui peut ensuite être fusionnée."}
     source: {name: "TERMIUM Plus", url: "https://www.btb.termiumplus.gc.ca/", checked: "2026-11-02"}
+  - id: buffer
+    kind: term
+    en: {full: "buffer", definition: "Busy time of the resources before or after a slot, which no booking takes."}
+    fr: {full: "marge", definition: "Temps occupé des ressources avant ou après une plage horaire, qu’aucun rendez-vous ne prend."}
+    source: {name: "FPSOT appointments specification, APT-022; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: calendar-export
+    kind: term
+    en: {full: "calendar export", definition: "An iCalendar file of one booking, with a stable UID and a SEQUENCE that grows with each change."}
+    fr: {full: "exportation de calendrier", definition: "Fichier iCalendar d’un rendez-vous, avec un UID stable et une SEQUENCE qui croît à chaque modification."}
+    source: {name: "FPSOT appointments specification, APT-074; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: card-data
     kind: term
     en: {full: "card data", definition: "The card number, the security code, the expiry date, the track data and the PIN of a payment card."}
@@ -571,6 +606,16 @@ terms:
     en: {full: "case", definition: "The matter that a body works on after an application, which a later case specification will hold."}
     fr: {full: "affaire", definition: "Ce que traite un organisme à la suite d’une demande, que contiendra une future spécification sur le traitement des affaires."}
     source: {name: "FPSOT applications specification, APP-032; French form approved by the lead on 2026-11-26", url: "https://github.com/fpsot-org/fpsot-spec-applications", checked: "2026-11-26"}
+  - id: check-in
+    kind: term
+    en: {full: "check-in", definition: "The record that a person arrived for a booked appointment, with its instant, its method and the acting party."}
+    fr: {full: "enregistrement", definition: "Donnée qui atteste qu’une personne est arrivée à un rendez-vous, avec son instant, sa méthode et la partie qui agit."}
+    source: {name: "eServiceCanada, French version; French form approved by the lead on 2026-12-05", url: "https://eservices.canada.ca/fr/reservation/", checked: "2026-11-28"}
+  - id: check-in-rule
+    kind: term
+    en: {full: "check-in rule", definition: "A rule that a service type declares, with a code, a version and a condition in plain language, which may record an outcome without staff."}
+    fr: {full: "règle d’enregistrement", definition: "Règle que déclare un type de service, avec un code, une version et une condition en langage clair, qui peut consigner un résultat sans le personnel."}
+    source: {name: "FPSOT appointments specification, APT-041; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: checkpoint
     kind: term
     en: {full: "checkpoint", definition: "A short signed statement of the size and the root hash of a transparency log at one moment."}
@@ -726,11 +771,21 @@ terms:
     en: {full: "evidence record", definition: "A structure of hash trees and time stamps that proves that data existed unchanged since a given time, and that one renews before its algorithms weaken."}
     fr: {full: "dossier de preuves", definition: "Structure d'arbres de hachage et d'horodatages qui prouve que des données existent sans changement depuis un moment donné, et qu'on renouvelle avant que ses algorithmes ne faiblissent."}
     source: {name: "RFC 4998, Evidence Record Syntax; French form set by the FPSOT French review of 2026-11-11 (no GDT record found)", url: "https://www.rfc-editor.org/info/rfc4998", checked: "2026-11-11"}
+  - id: excuse-deadline
+    kind: term
+    en: {full: "excuse deadline", definition: "The local date of a no-show plus the excuse period of the service type, until which the person may give a reason."}
+    fr: {full: "échéance d’excuse", definition: "Date locale d’une non-présentation plus le délai d’excuse du type de service, jusqu’à laquelle la personne peut donner une raison."}
+    source: {name: "FPSOT appointments specification, APT-045; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: extract
     kind: term
     en: {full: "extract", definition: "A sealed record of what a register shows about a subject, as of one instant and as recorded at another."}
     fr: {full: "extrait", definition: "Document cacheté de ce qu’un registre montre sur un sujet, à un instant donné, tel qu’enregistré à un autre."}
     source: {name: "FPSOT registry specification, REG-084; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-11-18"}
+  - id: fairness-rule
+    kind: term
+    en: {full: "fairness rule", definition: "The published rule of a scheduled release: its opening, its pre-queue, how the order is drawn, its admission rate and its lifetimes."}
+    fr: {full: "règle d’équité", definition: "Règle publiée d’une ouverture planifiée : son heure, sa préfile, la façon de tirer l’ordre, son débit d’admission et ses durées de validité."}
+    source: {name: "FPSOT appointments specification, APT-060; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: fee
     kind: term
     en: {full: "fee", definition: "An amount that a public body charges under a law for a service, a right, a document or the use of a facility."}
@@ -816,6 +871,26 @@ terms:
     en: {full: "fundamental rights impact assessment", definition: "An assessment, before first use, of the effects of a high-risk artificial intelligence system on the fundamental rights of the people it concerns."}
     fr: {full: "analyse d'impact sur les droits fondamentaux", definition: "Analyse, avant la première utilisation, des effets d'un système d'intelligence artificielle à haut risque sur les droits fondamentaux des personnes visées."}
     source: {name: "Regulation (EU) 2024/1689, article 27, French version to confirm", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj", checked: "2026-11-15"}
+  - id: grace-period
+    kind: term
+    en: {full: "grace period", definition: "How long after the start of an appointment a late person still counts as arrived, before anyone may record a no-show."}
+    fr: {full: "délai de grâce", definition: "Temps après le début d’un rendez-vous pendant lequel une personne en retard compte encore comme arrivée, avant que quiconque puisse consigner une non-présentation."}
+    source: {name: "FPSOT appointments specification, APT-041; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: group-slot
+    kind: term
+    en: {full: "group slot", definition: "A time slot whose capacity holds several bookings, and which counts once against each of its resources."}
+    fr: {full: "plage horaire de groupe", definition: "Plage horaire dont la capacité contient plusieurs rendez-vous, et qui compte une seule fois pour chacune de ses ressources."}
+    source: {name: "FPSOT appointments specification, APT-032; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: hoarding
+    kind: term
+    en: {full: "hoarding", definition: "Booking more slots than one needs, to hold them or to resell them."}
+    fr: {full: "accaparement", definition: "Fait de réserver plus de plages horaires qu’il n’en faut, pour les garder ou les revendre."}
+    source: {name: "FPSOT appointments specification, APT-096 and APT-097; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: hold
+    kind: term
+    en: {full: "hold", definition: "A short reservation of a time slot while a person books, with a declared duration, which ends on expiry, cancellation or abandonment."}
+    fr: {full: "retenue", definition: "Réservation brève d’une plage horaire pendant qu’une personne réserve, d’une durée déclarée, qui prend fin à l’expiration, à l’annulation ou à l’abandon."}
+    source: {name: "FPSOT appointments specification, APT-031; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: homologation
     kind: term
     en: {full: "homologation", definition: "A step before a tender in which a buyer checks that goods conform to a recognized standard or an established technical specification, and lists those that do."}
@@ -856,6 +931,11 @@ terms:
     en: {full: "jurisdiction profile", definition: "A released set of the legal parameters that the law of one jurisdiction sets for a kind of software, each with its source."}
     fr: {full: "profil juridictionnel", definition: "Ensemble publié des paramètres juridiques que le droit d’une collectivité publique fixe pour un genre de logiciel, chacun avec sa source."}
     source: {name: "Broader definition proposed by the FPSOT registry specification, REG-013, to replace the one of DEC-011; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-11-18"}
+  - id: keyed-pseudonym
+    kind: term
+    en: {full: "keyed pseudonym", definition: "A value that a keyed hash derives from an account or a key, which lets a service count without knowing who the person is."}
+    fr: {full: "pseudonyme à clé", definition: "Valeur qu’un hachage à clé tire d’un compte ou d’une clé, et qui permet à un service de compter sans savoir qui est la personne."}
+    source: {name: "FPSOT observability specification, OBS-093; FPSOT appointments specification, APT-061 and APT-063", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: legal-effect
     kind: term
     en: {full: "legal effect", definition: "What registration does in law: identify an asset for the administration, give notice or opposability, or create or prove title."}
@@ -901,6 +981,21 @@ terms:
     en: {full: "low-materiality fee", definition: "A federal fee that the Low-materiality Fees Regulations exclude from sections 3 to 18 of the Service Fees Act, such as a fee below $51."}
     fr: {full: "frais de faible importance", definition: "Frais fédéraux que le Règlement sur les frais de faible importance soustrait aux articles 3 à 18 de la Loi sur les frais de service, comme des frais inférieurs à 51 $."}
     source: {name: "Loi sur les frais de service, article 22 (official French form)", url: "https://laws-lois.justice.gc.ca/fra/lois/S-8.4/TexteComplet.html", checked: "2026-11-21"}
+  - id: manage-link
+    kind: term
+    en: {full: "manage link", definition: "A link on a domain of the body that opens one booking only, to change or cancel it, and that expires."}
+    fr: {full: "lien de gestion", definition: "Lien sur un domaine de l’organisme qui n’ouvre qu’un seul rendez-vous, pour le modifier ou l’annuler, et qui expire."}
+    source: {name: "FPSOT appointments specification, APT-073; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: manage-page
+    kind: term
+    en: {full: "manage page", definition: "A page on a domain of the body, with no secret in its address, that asks for the reference with a second factor, or a sign-in, before it opens a booking."}
+    fr: {full: "page de gestion", definition: "Page sur un domaine de l’organisme, sans secret dans son adresse, qui demande le numéro avec un second facteur, ou une connexion, avant d’ouvrir un rendez-vous."}
+    source: {name: "FPSOT appointments specification, APT-073 and APT-074; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: minimum-notice
+    kind: term
+    en: {full: "minimum notice", definition: "How long before the start of a slot a person must book it."}
+    fr: {full: "préavis minimal", definition: "Temps avant le début d’une plage horaire où une personne doit au plus tard la réserver."}
+    source: {name: "FPSOT appointments specification, APT-022; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: mirror
     kind: term
     en: {full: "mirror", definition: "A party that keeps and serves a full copy of a transparency log, so that the log outlives its operator."}
@@ -911,6 +1006,26 @@ terms:
     en: {full: "monitor", definition: "A party that reads every entry of a transparency log and compares it with what the issuer meant to publish."}
     fr: {full: "vigie", definition: "Partie qui lit chaque entrée d'un journal de transparence et la compare avec ce que l'émetteur voulait publier."}
     source: {name: "RFC 9162, section 8.2 for the English form; French form set by the FPSOT French review of 2026-11-11 (vigie is the usual Québec word for a watch function)", url: "https://www.rfc-editor.org/info/rfc9162", checked: "2026-11-11"}
+  - id: no-show
+    kind: term
+    en: {full: "no-show", definition: "The fact that a person did not come to a booked appointment, which a person or a declared rule records after the grace period."}
+    fr: {full: "non-présentation", definition: "Fait qu’une personne ne s’est pas présentée à un rendez-vous, que consigne une personne ou une règle déclarée après le délai de grâce."}
+    source: {name: "Grand dictionnaire terminologique, fiche 8417745 (défaillance preferred; non-présentation accepted)", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8417745", checked: "2026-11-28"}
+  - id: no-show-policy
+    kind: term
+    en: {full: "no-show policy", definition: "The data of a profile that a consequence of a no-show needs from the law: its consequence, its legal basis, its cancellation window and the misses that it counts."}
+    fr: {full: "politique de non-présentation", definition: "Données d’un profil dont a besoin une conséquence d’une non-présentation selon la loi : sa conséquence, son fondement juridique, son délai d’annulation et les absences qu’elle compte."}
+    source: {name: "FPSOT appointments specification, APT-043; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: no-show-reversal
+    kind: term
+    en: {full: "reversal of a no-show", definition: "The act by which staff replace a recorded no-show with another outcome, with a reason, which withdraws each consequence."}
+    fr: {full: "levée de la non-présentation", definition: "Acte par lequel le personnel remplace une non-présentation consignée par un autre résultat, avec un motif, ce qui retire chaque conséquence."}
+    source: {name: "FPSOT appointments specification, APT-042; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: non-transferable
+    kind: term
+    en: {full: "non-transferable", definition: "Said of a booking that keeps its subject across its replacements, and that only its subject, a representative on record or staff may book, change or cancel."}
+    fr: {full: "incessible", definition: "Se dit d’un rendez-vous qui garde sa personne visée dans ses remplacements, et que seuls sa personne visée, un représentant au dossier ou le personnel peuvent réserver, modifier ou annuler."}
+    source: {name: "FPSOT appointments specification, APT-096; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: omission-reason
     kind: term
     en: {full: "omission reason", definition: "The code that tells why a view leaves a field out, such as a law, an application, a missing value or a destruction."}
@@ -971,6 +1086,16 @@ terms:
     en: {full: "plugin", definition: "A component that adds a function to a tool, such as a build tool or a linter."}
     fr: {full: "plugiciel", definition: "Composant qui ajoute une fonction à un outil, comme un outil de construction ou un analyseur statique."}
     source: {name: "Office québécois de la langue française, plugiciel; to confirm", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/", checked: "2026-11-18"}
+  - id: pre-application
+    kind: term
+    en: {full: "pre-application", definition: "An application that a person starts online before an appointment, whose number keys that appointment."}
+    fr: {full: "prédemande", definition: "Demande qu’une personne commence en ligne avant un rendez-vous, et dont le numéro sert de clé à ce rendez-vous."}
+    source: {name: "Agence nationale des titres sécurisés, coordination interface", url: "https://api-coordination.rendezvouspasseport.ants.gouv.fr/docs", checked: "2026-11-28"}
+  - id: pre-queue
+    kind: term
+    en: {full: "pre-queue", definition: "The people who wait in a virtual waiting room before a scheduled opening, who get a random order at the opening."}
+    fr: {full: "préfile", definition: "Personnes qui attendent dans une salle d’attente virtuelle avant une ouverture planifiée, et qui reçoivent un ordre aléatoire à l’heure d’ouverture."}
+    source: {name: "FPSOT appointments specification, APT-061; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: principal-reason
     kind: term
     en: {full: "principal reason", definition: "A reason that drove the result of a decision more than the others, of which a notice gives at most four."}
@@ -996,11 +1121,21 @@ terms:
     en: {full: "provider notification", definition: "A signed message that a payment provider sends to tell a body that an object changed, often called a webhook."}
     fr: {full: "avis du fournisseur", definition: "Message signé qu’un fournisseur de paiement envoie pour informer un organisme qu’un objet a changé, souvent appelé webhook."}
     source: {name: "FPSOT fees specification, FEE-070 to FEE-072; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-fees", checked: "2026-11-21"}
+  - id: public-name
+    kind: term
+    en: {full: "public name", definition: "The neutral name of a service point, which names no program, and which reminders, calendar exports and public displays use."}
+    fr: {full: "nom public", definition: "Nom neutre d’un point de service, qui ne nomme aucun programme, et qu’emploient les rappels, les exportations de calendrier et les affichages publics."}
+    source: {name: "FPSOT appointments specification, APT-020; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: publicity-regime
     kind: term
     en: {full: "publicity regime", definition: "Who may see a register: everyone, everyone with exceptions, people who meet a condition, or no one outside the body."}
     fr: {full: "régime de publicité", definition: "Qui peut voir un registre : tout le monde, tout le monde avec des exceptions, les personnes qui remplissent une condition, ou personne hors de l’organisme."}
     source: {name: "FPSOT registry specification, REG-012; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-11-18"}
+  - id: queue
+    kind: term
+    en: {full: "queue", definition: "The ordered set of tickets of one service point that staff call, with its priority classes and its rules of order."}
+    fr: {full: "file d’attente", definition: "Ensemble ordonné des billets d’un point de service que le personnel appelle, avec ses catégories prioritaires et ses règles d’ordre."}
+    source: {name: "Grand dictionnaire terminologique, fiche 17484992", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17484992", checked: "2026-11-28"}
   - id: reason-code
     kind: term
     en: {full: "reason code", definition: "The code of a concept of a reason scheme that names one factor of a decision."}
@@ -1156,11 +1291,21 @@ terms:
     en: {full: "service declaration", definition: "The file in which a program states its forms, its clocks, its channels, its drafts and its rules on closing and self-declared submissions."}
     fr: {full: "déclaration de service", definition: "Fichier dans lequel un programme indique ses formulaires, ses décomptes, ses canaux, ses brouillons et ses règles sur la fermeture et le dépôt sur simple déclaration."}
     source: {name: "FPSOT applications specification, APP-012; French form to confirm; not to be confused with the déclaration de services aux citoyens of article 6 of the Loi sur l'administration publique", url: "https://github.com/fpsot-org/fpsot-spec-applications", checked: "2026-11-26"}
+  - id: service-point
+    kind: term
+    en: {full: "service point", definition: "A place or a virtual channel where a public body serves people, with its own address or link, its accessibility and its time zone."}
+    fr: {full: "point de service", definition: "Lieu ou canal virtuel où un organisme public sert les personnes, avec sa propre adresse ou son lien, son accessibilité et son fuseau horaire."}
+    source: {name: "FPSOT appointments specification, APT-020; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: service-standard
     kind: term
     en: {full: "service standard", definition: "A published promise of how well or how fast a service performs in normal conditions, in a form that can be measured."}
     fr: {full: "norme de service", definition: "Promesse publiée sur la qualité ou la rapidité d’un service dans des conditions normales, sous une forme mesurable."}
     source: {name: "Policy on Service and Digital, Treasury Board of Canada Secretariat, definitions (official French form; definition in FPSOT wording)", url: "https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603", checked: "2026-11-23"}
+  - id: service-type
+    kind: term
+    en: {full: "service type", definition: "What a person can book, declared as data: its duration, its resources, its cut-offs, its rules and the personal data that it collects."}
+    fr: {full: "type de service", definition: "Ce qu’une personne peut réserver, déclaré en données : sa durée, ses ressources, ses heures limites, ses règles et les renseignements personnels qu’il recueille."}
+    source: {name: "FPSOT appointments specification, APT-022; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: settlement
     kind: term
     en: {full: "settlement", definition: "The fact that a payout carried the funds of a successful payment attempt to the account of the body."}
@@ -1196,6 +1341,16 @@ terms:
     en: {full: "test double", definition: "A component that stands in for a real dependency during a test, such as a component that returns fixed answers."}
     fr: {full: "doublure de test", definition: "Composant qui remplace une dépendance réelle pendant un test, par exemple un composant qui renvoie des réponses fixes."}
     source: {name: "ISTQB Glossary 4.8.1, test double (no GDT record found)", url: "https://glossary.istqb.org/en_US/term/test-double", checked: "2026-11-08"}
+  - id: ticket
+    kind: term
+    en: {full: "ticket", definition: "The code of a walk-in or check-in visit in a queue: a queue code and three digits, which holds no personal data."}
+    fr: {full: "billet", definition: "Code d’une visite sans rendez-vous ou enregistrée dans une file d’attente : un code de file et trois chiffres, sans renseignement personnel."}
+    source: {name: "Grand dictionnaire terminologique, fiche 8416009 (billet preferred, ticket accepted)", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8416009/ticket", checked: "2026-11-28"}
+  - id: time-slot
+    kind: term
+    en: {full: "time slot", definition: "A span of time of the resources of one service type that a person can hold or book, stored with its local time, its zone and its instant."}
+    fr: {full: "plage horaire", definition: "Période des ressources d’un type de service qu’une personne peut retenir ou réserver, gardée avec son heure locale, son fuseau et son instant."}
+    source: {name: "Grand dictionnaire terminologique, fiche 26502746", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26502746", checked: "2026-11-28"}
   - id: time-stamp
     kind: term
     en: {full: "time stamp", definition: "A token in which a trusted authority signs a hash and the time at which it saw that hash."}
@@ -1241,6 +1396,11 @@ terms:
     en: {full: "virtual thread", definition: "A light Java thread that the JDK schedules on a small number of platform threads."}
     fr: {full: "fil virtuel", definition: "Fil d’exécution Java léger que le JDK planifie sur un petit nombre de fils de la plateforme."}
     source: {name: "OpenJDK, JEP 444, for the English form; French form to confirm", url: "https://openjdk.org/jeps/444", checked: "2026-11-18"}
+  - id: virtual-waiting-room
+    kind: term
+    en: {full: "virtual waiting room", definition: "A service in front of a release of slots that admits people in a published order at a declared rate, with signed tokens."}
+    fr: {full: "salle d’attente virtuelle", definition: "Service placé devant une ouverture de plages horaires, qui admet les personnes dans un ordre publié, selon un débit déclaré, avec des jetons signés."}
+    source: {name: "FPSOT appointments specification, APT-060; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
   - id: visibility-class
     kind: term
     en: {full: "visibility class", definition: "Who may see a field of a register: the public, the parties, the agency or only named roles."}
@@ -1251,11 +1411,21 @@ terms:
     en: {full: "vulnerability", definition: "A weakness in software or in a specification that an attacker can exploit to harm its security."}
     fr: {full: "vulnérabilité", definition: "Faiblesse d'un logiciel ou d'une spécification qu'un attaquant peut exploiter pour nuire à sa sécurité."}
     source: {name: "Grand dictionnaire terminologique", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26578865/vulnerabilite", checked: "2026-11-08"}
+  - id: waitlist
+    kind: term
+    en: {full: "waitlist", definition: "A list of people who asked for an earlier slot, which sends a capped number of offers and never moves a booking on its own."}
+    fr: {full: "liste d’attente", definition: "Liste des personnes qui ont demandé une plage horaire plus tôt, qui envoie un nombre limité d’offres et ne déplace jamais un rendez-vous d’elle-même."}
+    source: {name: "Grand dictionnaire terminologique, fiche 17042264", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17042264", checked: "2026-11-28"}
   - id: waiver
     kind: term
     en: {full: "waiver", definition: "A choice of a person with the authority to excuse a payer from a fee, where the law allows discretion."}
     fr: {full: "dispense", definition: "Choix d’une personne qui a le pouvoir d’exempter une personne de frais, quand la loi laisse une discrétion."}
     source: {name: "FPSOT fees specification, FEE-028, after DEC-026; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-fees", checked: "2026-11-21"}
+  - id: walk-in
+    kind: term
+    en: {full: "walk-in", definition: "A visit to a service point without an appointment, which a queue serves."}
+    fr: {full: "sans rendez-vous", definition: "Visite à un point de service sans rendez-vous, que sert une file d’attente."}
+    source: {name: "Grand dictionnaire terminologique, fiche 8870350; eServiceCanada, French version", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8870350", checked: "2026-11-28"}
   - id: witness
     kind: term
     en: {full: "witness", definition: "An independent party that cosigns a checkpoint of a transparency log only after it checks that the log has only grown since the last checkpoint it saw."}
