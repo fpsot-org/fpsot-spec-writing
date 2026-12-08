@@ -6,6 +6,16 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [0.2.14] - 2026-12-08
+
+### Added
+
+- The terms of the case specification (30 terms).
+
+### Changed
+
+- The definition of case, which now covers cases that no application opened.
+
 ## [0.2.13] - 2026-12-05
 
 ### Added

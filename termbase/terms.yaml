@@ -506,6 +506,11 @@ terms:
     en: {full: "access token", definition: "A credential that an authorization server issues to a client, so that the client can call an API within set limits."}
     fr: {full: "jeton d'accès", definition: "Justificatif qu'un serveur d'autorisation remet à un client, pour que celui-ci appelle une API dans des limites fixées."}
     source: {name: "IETF RFC 6749 (English); no GDT or TERMIUM Plus record found, French as used in Canadian French technical documentation", url: "https://www.rfc-editor.org/info/rfc6749", checked: "2026-11-10"}
+  - id: accommodation-request
+    kind: term
+    en: {full: "accommodation request", definition: "A request of a participant for a measure that removes a barrier, recorded with the category of need and never with a diagnosis."}
+    fr: {full: "demande d’accommodement", definition: "Demande d’un participant pour une mesure qui lève un obstacle, consignée avec la catégorie de besoin et jamais avec un diagnostic."}
+    source: {name: "FPSOT case specification, CAS-057, after the mesures d'accommodement raisonnables of the Québec act on the rights of disabled persons, article 26.5", url: "https://www.legisquebec.gouv.qc.ca/fr/document/lc/E-20.1", checked: "2026-12-07"}
   - id: acknowledgment
     kind: term
     en: {full: "acknowledgment of receipt", definition: "The message that a public body sends for each submission, with the reference number, the received time, the body that handles it and what comes next."}
@@ -521,6 +526,11 @@ terms:
     en: {full: "acting party", definition: "The party who does an act on an application file, recorded apart from the party whose file it is."}
     fr: {full: "partie agissante", definition: "Partie qui fait un acte sur un dossier de demande, consignée séparément de la partie à qui appartient le dossier."}
     source: {name: "FPSOT applications specification, APP-071; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-applications", checked: "2026-11-26"}
+  - id: adjournment
+    kind: term
+    en: {full: "adjournment", definition: "The putting off of a session of a hearing to a later session, with who asked and why."}
+    fr: {full: "ajournement", definition: "Report d’une séance d’audience à une séance ultérieure, avec la personne qui l’a demandé et le motif."}
+    source: {name: "FPSOT case specification, CAS-097; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: adjustment
     kind: term
     en: {full: "adjustment", definition: "A coded need of a person for an appointment, such as an interpreter or a step-free room, that the booking takes as a resource."}
@@ -571,6 +581,11 @@ terms:
     en: {full: "authorization engine", definition: "A service that decides whether a subject may take an action on a resource, from policies and relationships, and returns the decision to the service that asks."}
     fr: {full: "moteur d'autorisation", definition: "Service qui décide si un sujet peut faire une action sur une ressource, à partir de politiques et de relations, et qui rend la décision au service qui la demande."}
     source: {name: "OpenID AuthZEN Authorization API 1.0 (policy decision point; English); no GDT or TERMIUM Plus record found, French built on the GDT term autorisation", url: "https://openid.net/specs/authorization-api-1_0-final.html", checked: "2026-11-10"}
+  - id: batch-review
+    kind: term
+    en: {full: "batch review", definition: "A search for every case that a rule version, a decision type or a defect touched, with one review task for each case found, in a new linked review case when a decision record decided it."}
+    fr: {full: "révision en lot", definition: "Recherche de chaque affaire qu’une version de règles, un type de décision ou un défaut a touchée, avec une tâche de révision pour chaque affaire trouvée, dans une nouvelle affaire de révision liée quand un enregistrement de décision l’a tranchée."}
+    source: {name: "FPSOT case specification, CAS-106; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: beneficial-owner
     kind: term
     en: {full: "beneficial owner", definition: "A person who in the end owns or controls a business, as a register of beneficial owners records them."}
@@ -603,9 +618,24 @@ terms:
     source: {name: "FPSOT fees specification, FEE-046; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-fees", checked: "2026-11-21"}
   - id: case
     kind: term
-    en: {full: "case", definition: "The matter that a body works on after an application, which a later case specification will hold."}
-    fr: {full: "affaire", definition: "Ce que traite un organisme à la suite d’une demande, que contiendra une future spécification sur le traitement des affaires."}
-    source: {name: "FPSOT applications specification, APP-032; French form approved by the lead on 2026-11-26", url: "https://github.com/fpsot-org/fpsot-spec-applications", checked: "2026-11-26"}
+    en: {full: "case", definition: "A matter that a public body handles until it closes, whether an application, the body's own motion, a referral, a complaint or an appeal opened it."}
+    fr: {full: "affaire", definition: "Question qu’un organisme public traite jusqu’à sa fermeture, qu’une demande, l’initiative de l’organisme, un renvoi, une plainte ou un recours l’ait ouverte."}
+    source: {name: "FPSOT case specification, CAS-030; wider definition that replaces the one from APP-032; French form approved by the lead on 2026-11-26", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
+  - id: case-link
+    kind: term
+    en: {full: "case link", definition: "A typed and append-only link from one case to another case, here or at another body."}
+    fr: {full: "lien entre affaires", definition: "Lien typé, en ajout seul, d’une affaire vers une autre affaire, ici ou dans un autre organisme."}
+    source: {name: "FPSOT case specification, CAS-100; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
+  - id: case-owner
+    kind: term
+    en: {full: "owner", definition: "The one person, or the one queue of a named unit, that answers for an open case at a given time."}
+    fr: {full: "titulaire de l’affaire", definition: "Personne unique, ou file unique d’une unité nommée, qui répond d’une affaire ouverte à un moment donné."}
+    source: {name: "FPSOT case specification, CAS-037; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
+  - id: case-type
+    kind: term
+    en: {full: "case type", definition: "A kind of case that one body handles, published as versioned data with its regime, its clocks, its roles and its decision types."}
+    fr: {full: "type d’affaire", definition: "Genre d’affaire qu’un organisme traite, publié en données versionnées avec son régime, ses décomptes, ses rôles et ses types de décision."}
+    source: {name: "FPSOT case specification, CAS-020; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: check-in
     kind: term
     en: {full: "check-in", definition: "The record that a person arrived for a booked appointment, with its instant, its method and the acting party."}
@@ -651,6 +681,11 @@ terms:
     en: {full: "commitment", definition: "The salted hash of a sealed filing, which is its entry in the transparency log."}
     fr: {full: "condensé salé", definition: "Condensé salé d’une déclaration cachetée, qui est son entrée dans le journal de transparence."}
     source: {name: "FPSOT registry specification, REG-031, after LOG-031; French form as in the signed records specification, to confirm", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-11-18"}
+  - id: confidentiality-order
+    kind: term
+    en: {full: "confidentiality order", definition: "An order that restricts the publicity of a hearing, of a record, of an exhibit or of an identity, with its ground."}
+    fr: {full: "ordonnance de confidentialité", definition: "Ordonnance qui restreint la publicité d’une audience, d’un dossier, d’une pièce ou d’une identité, avec son motif."}
+    source: {name: "FPSOT case specification, CAS-094; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: conformance-class
     kind: term
     en: {full: "conformance class", definition: "A named set of requirements of a specification that a product or document can meet as a whole."}
@@ -706,6 +741,16 @@ terms:
     en: {full: "decision type", definition: "A kind of individual decision that a public body makes under one legal authority, such as eligibility for one benefit."}
     fr: {full: "type de décision", definition: "Catégorie de décisions individuelles qu'un organisme public prend en vertu d'un même pouvoir légal, comme l'admissibilité à une prestation."}
     source: {name: "FPSOT decisions specification, DEC-010; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-decisions", checked: "2026-11-15"}
+  - id: deemed-acceptance
+    kind: term
+    en: {full: "deemed acceptance", definition: "An acceptance that the law draws from the silence of a body once a time limit passes."}
+    fr: {full: "acceptation implicite", definition: "Acceptation que la loi tire du silence d’un organisme une fois un délai écoulé."}
+    source: {name: "Code des relations entre le public et l'administration, article L231-1, read in a reproduction, to be verified", url: "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000031366350/", checked: "2026-12-07"}
+  - id: deemed-rejection
+    kind: term
+    en: {full: "deemed rejection", definition: "A rejection that the law draws from the silence of a body once a time limit passes."}
+    fr: {full: "rejet implicite", definition: "Rejet que la loi tire du silence d’un organisme une fois un délai écoulé."}
+    source: {name: "Code des relations entre le public et l'administration, article L231-4, read in a reproduction, to be verified; Loi sur l'accès, article 52 (refus réputé)", url: "https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-2.1", checked: "2026-12-07"}
   - id: degree-of-automation
     kind: term
     en: {full: "degree of automation", definition: "How much a person took part in a decision, derived from its review steps: fully automated, confirmed by a person or decided by a person."}
@@ -721,11 +766,21 @@ terms:
     en: {full: "derived state", definition: "The state of a register that a replay of its completed filings gives, as of one instant and as recorded at another."}
     fr: {full: "état dérivé", definition: "État d’un registre que donne le rejeu de ses déclarations achevées, à un instant donné, tel qu’enregistré à un autre."}
     source: {name: "FPSOT registry specification, REG-040; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-11-18"}
+  - id: designated-representative
+    kind: term
+    en: {full: "designated representative", definition: "A person whom a body designates to act for a party who cannot take part alone, such as a minor."}
+    fr: {full: "représentant désigné", definition: "Personne qu’un organisme désigne pour agir pour une partie qui ne peut participer seule, comme une personne mineure."}
+    source: {name: "Immigration and Refugee Protection Act, section 167(2), read in English; French form approved by the lead on 2026-12-08", url: "https://laws-lois.justice.gc.ca/eng/acts/I-2.5/FullText.html", checked: "2026-12-07"}
   - id: destruction-filing
     kind: term
     en: {full: "destruction filing", definition: "A filing that destroys the content and the salt of every earlier filing that holds a value that a law or an order targets, and leaves tombstones."}
     fr: {full: "déclaration de destruction", definition: "Déclaration qui détruit le contenu et le sel de déclarations antérieures en vertu d’une loi ou d’une ordonnance, et laisse des traces de destruction."}
     source: {name: "FPSOT registry specification, REG-093; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-11-18"}
+  - id: disclosure
+    kind: term
+    en: {full: "disclosure", definition: "The act of giving a participant an exhibit or a rendition of it, which the case logs with the instant, the channel and the actor."}
+    fr: {full: "communication", definition: "Fait de remettre à un participant une pièce ou une version dérivée de celle-ci, que l’affaire consigne avec l’instant, le canal et l’auteur."}
+    source: {name: "FPSOT case specification, CAS-073; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: dispute
     kind: term
     en: {full: "dispute", definition: "A challenge of a card payment that the bank of the payer opens, which can take the payment back from the body."}
@@ -776,6 +831,21 @@ terms:
     en: {full: "excuse deadline", definition: "The local date of a no-show plus the excuse period of the service type, until which the person may give a reason."}
     fr: {full: "échéance d’excuse", definition: "Date locale d’une non-présentation plus le délai d’excuse du type de service, jusqu’à laquelle la personne peut donner une raison."}
     source: {name: "FPSOT appointments specification, APT-045; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: exhibit
+    kind: term
+    en: {full: "exhibit", definition: "A document of a case, kept as a reference with its versions, its renditions, its provenance and a log of each disclosure."}
+    fr: {full: "pièce", definition: "Document d’une affaire, gardé comme référence avec ses versions, ses versions dérivées, sa provenance et un journal de chaque communication."}
+    source: {name: "FPSOT case specification, CAS-070; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
+  - id: expiry-effect
+    kind: term
+    en: {full: "expiry effect", definition: "What the law of a profile says follows when a clock expires, such as none, a deemed acceptance or a recourse, which a case service only states."}
+    fr: {full: "effet de l’expiration", definition: "Ce que la loi d’un profil prévoit à l’expiration d’un décompte, comme aucun effet, une acceptation implicite ou un recours, et qu’un service ne fait qu’indiquer."}
+    source: {name: "FPSOT case specification, CAS-065; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
+  - id: extension
+    kind: term
+    en: {full: "extension", definition: "A later date for a clock, with its legal source, who decided it and the notice when the law asks for one."}
+    fr: {full: "prolongation", definition: "Date plus tardive pour un décompte, avec sa source juridique, la personne qui l’a décidée et l’avis quand la loi en exige un."}
+    source: {name: "FPSOT case specification, CAS-063; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: extract
     kind: term
     en: {full: "extract", definition: "A sealed record of what a register shows about a subject, as of one instant and as recorded at another."}
@@ -861,6 +931,11 @@ terms:
     en: {full: "full grant", definition: "A decision outcome that gives the applicant all that the application asks; every other result of a decision is adverse to the applicant."}
     fr: {full: "octroi complet", definition: "Issue d’une décision qui accorde à la personne tout ce que sa demande sollicite; tout autre résultat d’une décision lui est défavorable."}
     source: {name: "FPSOT applications specification, APP-032 and APP-052, after the result kinds of DEC-024; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-applications", checked: "2026-11-26"}
+  - id: full-grant-outcome
+    kind: term
+    en: {full: "full-grant outcome", definition: "An outcome of a decision type that grants in full what the party asked; every other result is adverse."}
+    fr: {full: "issue d’acceptation totale", definition: "Issue d’un type de décision qui accorde entièrement ce que la partie a demandé; tout autre résultat est défavorable."}
+    source: {name: "FPSOT case specification, CAS-066, after APP-032; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: full-redirect
     kind: term
     en: {full: "full redirect", definition: "Sending the browser of the payer from a page of the body to the hosted payment page of the provider, with no part of the payment form on the page of the body."}
@@ -881,6 +956,21 @@ terms:
     en: {full: "group slot", definition: "A time slot whose capacity holds several bookings, and which counts once against each of its resources."}
     fr: {full: "plage horaire de groupe", definition: "Plage horaire dont la capacité contient plusieurs rendez-vous, et qui compte une seule fois pour chacune de ses ressources."}
     source: {name: "FPSOT appointments specification, APT-032; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: hearing
+    kind: term
+    en: {full: "hearing", definition: "A sitting at which a body hears the participants of one or more cases, in one or more sessions."}
+    fr: {full: "audience", definition: "Séance où un organisme entend les participants d’une ou de plusieurs affaires, en une ou plusieurs séances."}
+    source: {name: "Loi sur la justice administrative, article 10, read at LégisQuébec, current to 2026-10-15", url: "https://www.legisquebec.gouv.qc.ca/fr/document/lc/J-3", checked: "2026-12-07"}
+  - id: hearing-policy
+    kind: term
+    en: {full: "hearing policy", definition: "The hearing values of a profile: the publicity by default, the formats, who chooses the format, the recording and the statement of orders."}
+    fr: {full: "politique d’audience", definition: "Valeurs d’audience d’un profil : la publicité par défaut, les modes, qui choisit le mode, l’enregistrement et la mention des ordonnances."}
+    source: {name: "FPSOT case specification, CAS-092; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
+  - id: hearing-session
+    kind: term
+    en: {full: "session", definition: "One sitting of a hearing, whose time and place are a booking of the appointments specification."}
+    fr: {full: "séance", definition: "Une réunion d’une audience, dont l’heure et le lieu sont un rendez-vous de la spécification sur les rendez-vous."}
+    source: {name: "FPSOT case specification, CAS-091; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: hoarding
     kind: term
     en: {full: "hoarding", definition: "Booking more slots than one needs, to hold them or to resell them."}
@@ -911,11 +1001,21 @@ terms:
     en: {full: "impact level", definition: "The grade of the impact of a decision type on people, from level 1 to level 4, which decides the controls that apply."}
     fr: {full: "niveau d'incidence", definition: "Degré de l'incidence d'un type de décision sur les personnes, du niveau 1 au niveau 4, qui détermine les contrôles applicables."}
     source: {name: "Treasury Board of Canada Secretariat, Algorithmic Impact Assessment tool (French page: niveau d'incidence), to confirm", url: "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/algorithmic-impact-assessment.html", checked: "2026-11-15"}
+  - id: in-camera
+    kind: term
+    en: {full: "in camera", definition: "Said of a hearing or part of it that takes place without the public."}
+    fr: {full: "huis clos", definition: "Se dit d’une audience, ou d’une partie de celle-ci, qui se tient sans le public."}
+    source: {name: "Loi sur la justice administrative, article 10, read at LégisQuébec, current to 2026-10-15", url: "https://www.legisquebec.gouv.qc.ca/fr/document/lc/J-3", checked: "2026-12-07"}
   - id: inclusion-proof
     kind: term
     en: {full: "inclusion proof", definition: "The list of hashes that links one entry to the root hash of a Merkle tree, and so proves that the tree holds the entry."}
     fr: {full: "preuve d'inclusion", definition: "Liste de condensés qui relie une entrée au condensé racine d'un arbre de Merkle, et prouve ainsi que l'arbre contient l'entrée."}
     source: {name: "RFC 9162, section 2.1.3; French form set by the FPSOT French review of 2026-11-11 (no GDT record found)", url: "https://www.rfc-editor.org/info/rfc9162", checked: "2026-11-11"}
+  - id: independent-review
+    kind: term
+    en: {full: "independent review", definition: "A review that no person who took part in the decision under review may handle or decide."}
+    fr: {full: "révision indépendante", definition: "Révision qu’aucune personne ayant pris part à la décision en cause ne peut traiter ni trancher."}
+    source: {name: "FPSOT case specification, CAS-056; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: indexation-step
     kind: term
     en: {full: "indexation step", definition: "The record, in a fee schedule, of how one indexed value was set: the rule, the published rate, the cap, the raw result, the deferral and the rounded result."}
@@ -991,6 +1091,11 @@ terms:
     en: {full: "manage page", definition: "A page on a domain of the body, with no secret in its address, that asks for the reference with a second factor, or a sign-in, before it opens a booking."}
     fr: {full: "page de gestion", definition: "Page sur un domaine de l’organisme, sans secret dans son adresse, qui demande le numéro avec un second facteur, ou une connexion, avant d’ouvrir un rendez-vous."}
     source: {name: "FPSOT appointments specification, APT-073 and APT-074; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: milestone
+    kind: term
+    en: {full: "milestone", definition: "A dated fact of a case, apart from its state, such as a complete file or a hearing held."}
+    fr: {full: "jalon", definition: "Fait daté d’une affaire, distinct de son état, comme un dossier complet ou une audience tenue."}
+    source: {name: "FPSOT case specification, CAS-039, after the milestone of CMMN 1.1; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: minimum-notice
     kind: term
     en: {full: "minimum notice", definition: "How long before the start of a slot a person must book it."}
@@ -1026,6 +1131,11 @@ terms:
     en: {full: "non-transferable", definition: "Said of a booking that keeps its subject across its replacements, and that only its subject, a representative on record or staff may book, change or cancel."}
     fr: {full: "incessible", definition: "Se dit d’un rendez-vous qui garde sa personne visée dans ses remplacements, et que seuls sa personne visée, un représentant au dossier ou le personnel peuvent réserver, modifier ou annuler."}
     source: {name: "FPSOT appointments specification, APT-096; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: notice-of-intent
+    kind: term
+    en: {full: "notice of intent", definition: "A notice that tells a party, before an adverse decision, of the intended decision, its grounds and the complaints against it, with a time to respond."}
+    fr: {full: "préavis", definition: "Avis qui informe une partie, avant une décision défavorable, de la décision envisagée, de ses motifs et des plaintes qui la visent, avec un délai pour répondre."}
+    source: {name: "FPSOT case specification, CAS-066, after article 5 of the Loi sur la justice administrative; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: omission-reason
     kind: term
     en: {full: "omission reason", definition: "The code that tells why a view leaves a field out, such as a law, an application, a missing value or a destruction."}
@@ -1106,6 +1216,11 @@ terms:
     en: {full: "privacy impact assessment", definition: "A study, done before a system changes, of how the system affects the privacy of people and of how to reduce the risks."}
     fr: {full: "évaluation des facteurs relatifs à la vie privée", definition: "Étude, faite avant de modifier un système, de ses effets sur la vie privée des personnes et des façons d'en réduire les risques."}
     source: {name: "Gouvernement du Québec, Évaluation des facteurs relatifs à la vie privée (no GDT record found; the Québec and federal governments use this French term)", url: "https://www.quebec.ca/gouvernement/travailler-gouvernement/normes-gouvernance-pratiques-internes/protection-des-renseignements-personnels/evaluation-facteurs-relatifs-vie-privee", checked: "2026-11-10"}
+  - id: procedural-regime
+    kind: term
+    en: {full: "procedural regime", definition: "The set of steps that the law asks of a kind of case, such as an administrative regime with a duty of fairness or an adjudicative regime with impartial hearings."}
+    fr: {full: "régime procédural", definition: "Ensemble des étapes que la loi exige pour un genre d’affaire, comme un régime administratif d’équité ou un régime juridictionnel avec audiences impartiales."}
+    source: {name: "FPSOT case specification, CAS-022, after the two chapters of the Loi sur la justice administrative; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: progressive-enhancement
     kind: term
     en: {full: "progressive enhancement", definition: "Building a page that works in plain HTML first, then adding styles and scripts that improve it where they run."}
@@ -1161,6 +1276,16 @@ terms:
     en: {full: "record time", definition: "The knowledge cutoff of a decision: only facts and rule versions recorded at or before it count."}
     fr: {full: "moment d'enregistrement", definition: "Limite de connaissance d'une décision : seuls comptent les faits et les versions de règles enregistrés à ce moment ou avant."}
     source: {name: "Martin Fowler, Bitemporal History, for the English form; French form to confirm", url: "https://martinfowler.com/articles/bitemporal-history.html", checked: "2026-11-15"}
+  - id: recusal
+    kind: term
+    en: {full: "recusal", definition: "The withdrawal of a person from a case for a ground that could bias the decision, which the person declares or a party requests."}
+    fr: {full: "récusation", definition: "Retrait d’une personne d’une affaire pour un motif qui pourrait biaiser la décision, qu’elle déclare elle-même ou qu’une partie demande."}
+    source: {name: "Loi sur la justice administrative, articles 143 and 144, read at LégisQuébec, current to 2026-10-15", url: "https://www.legisquebec.gouv.qc.ca/fr/document/lc/J-3", checked: "2026-12-07"}
+  - id: redaction
+    kind: term
+    en: {full: "redaction", definition: "The removal of a protected part from a copy of a document, with its basis and its author, while the original stays whole."}
+    fr: {full: "caviardage", definition: "Retrait d’une partie protégée d’une copie d’un document, avec son motif et son auteur, pendant que l’original reste entier."}
+    source: {name: "FPSOT case specification, CAS-074; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: reference-number
     kind: term
     en: {full: "reference number", definition: "The random number that an applicant quotes for an application file, with a check character, which tells nothing about the person or the matter."}
@@ -1241,6 +1366,11 @@ terms:
     en: {full: "retention class", definition: "How long one kind of filing or evidence stays in a register, and the rule of the retention schedule that says so."}
     fr: {full: "catégorie de conservation", definition: "Durée pendant laquelle un genre de déclaration ou de pièce reste dans un registre, et règle du calendrier de conservation qui la fixe."}
     source: {name: "FPSOT registry specification, REG-090; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-11-18"}
+  - id: review-case
+    kind: term
+    en: {full: "review case", definition: "A new case that reviews, reconsiders, revises or appeals a decision of an earlier case, linked to that case and to the decision record under challenge."}
+    fr: {full: "affaire de révision", definition: "Nouvelle affaire qui révise, réexamine ou porte en appel une décision d’une affaire antérieure, liée à cette affaire et à l’enregistrement de la décision en cause."}
+    source: {name: "FPSOT case specification, CAS-101 and CAS-106; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: review-step
     kind: term
     en: {full: "review step", definition: "The record of one action of one person on a decision record that a service showed them."}
@@ -1316,6 +1446,11 @@ terms:
     en: {full: "single-page application", definition: "A web application that loads one page and then renders each view with scripts in the browser."}
     fr: {full: "application monopage", definition: "Application Web qui charge une seule page, puis affiche chaque vue au moyen de scripts dans le navigateur."}
     source: {name: "FPSOT code specification, COD-606; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-code", checked: "2026-11-18"}
+  - id: stalled-case
+    kind: term
+    en: {full: "stalled case", definition: "An open case that nothing moves, such as one with no open task and no running clock, or one whose tasks or requests all wait past their time, which the service flags."}
+    fr: {full: "affaire en souffrance", definition: "Affaire ouverte que rien ne fait avancer, comme une affaire sans tâche ouverte ni décompte en cours, ou dont les tâches ou les demandes attendent toutes au-delà de leur délai, que le service signale."}
+    source: {name: "FPSOT case specification, CAS-038; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: status
     kind: term
     en: {full: "status", definition: "Where one track of the processing of a filing stands, such as its payment, its review or its processing."}
@@ -1331,6 +1466,11 @@ terms:
     en: {full: "style edition", definition: "A named set of formatters and linters, with their versions and settings, that a project adopts as a whole."}
     fr: {full: "édition de style", definition: "Ensemble nommé d’outils de mise en forme et d’analyseurs statiques, avec leurs versions et leurs paramètres, qu’un projet adopte en bloc."}
     source: {name: "FPSOT code specification, COD-018, after the style editions of Rust; French form to confirm", url: "https://github.com/rust-lang/rust/blob/master/src/doc/style-guide/src/editions.md", checked: "2026-11-18"}
+  - id: suspension
+    kind: term
+    en: {full: "suspension", definition: "A stop of a clock for a while, with its reason, its cause and the notice sent, which pauses or restarts the clock as its case type says."}
+    fr: {full: "suspension", definition: "Arrêt temporaire d’un décompte, avec son motif, sa cause et l’avis envoyé, qui met le décompte en pause ou le fait repartir selon son type d’affaire."}
+    source: {name: "FPSOT case specification, CAS-062 and CAS-064; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: tenancy
     kind: term
     en: {full: "tenancy", definition: "How an owner group holds its interest: sole, joint or in common."}
@@ -1356,6 +1496,11 @@ terms:
     en: {full: "time stamp", definition: "A token in which a trusted authority signs a hash and the time at which it saw that hash."}
     fr: {full: "horodatage électronique", definition: "Jeton dans lequel une autorité de confiance signe un condensé et l'heure à laquelle elle l'a reçu."}
     source: {name: "Règlement (UE) no 910/2014, version française, article 3, horodatage électronique (English: electronic time stamp)", url: "https://eur-lex.europa.eu/eli/reg/2014/910/2024-05-20/fra", checked: "2026-11-11"}
+  - id: time-to-respond
+    kind: term
+    en: {full: "time to respond", definition: "A clock that a participant owes, such as the time to answer a notice of intent or a request for information."}
+    fr: {full: "délai de réponse", definition: "Décompte que doit un participant, comme le délai pour répondre à un préavis ou à une demande de renseignements."}
+    source: {name: "FPSOT case specification, CAS-038, CAS-066 and CAS-075; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
   - id: tombstone
     kind: term
     en: {full: "tombstone", definition: "What remains of a lawfully destroyed filing: its place in the chain, its dates, its type and the ids of its rows, with no other value."}
@@ -1446,3 +1591,8 @@ terms:
     en: {short: "YAML", full: "YAML Ain’t Markup Language", definition: "A text format for structured data that uses indentation, common in configuration files."}
     fr: {short: "YAML", full: "YAML Ain’t Markup Language", definition: "Format texte pour les données structurées qui repose sur l’indentation, courant dans les fichiers de configuration."}
     source: {name: "yaml.org (proper name, kept in English)", url: "https://yaml.org/spec/1.2.2/", checked: "2026-11-18"}
+  - id: working-note
+    kind: term
+    en: {full: "working note", definition: "A note of staff on a case, which is not an exhibit and reaches no participant unless someone promotes it."}
+    fr: {full: "note de travail", definition: "Note du personnel sur une affaire, qui n’est pas une pièce et ne parvient à aucun participant à moins d’être versée comme pièce."}
+    source: {name: "FPSOT case specification, CAS-077; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
