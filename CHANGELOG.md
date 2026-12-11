@@ -6,6 +6,12 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [0.2.15] - 2026-12-10
+
+### Added
+
+- The terms of the service requests specification (29 terms).
+
 ## [0.2.14] - 2026-12-08
 
 ### Added
