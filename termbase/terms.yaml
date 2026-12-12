@@ -551,6 +551,11 @@ terms:
     en: {full: "anti-starvation rule", definition: "The rule of a queue by which, after a stated count of calls out of arrival order, the next call takes the longest wait."}
     fr: {full: "règle contre l’attente indéfinie", definition: "Règle d’une file d’attente selon laquelle, après un nombre déclaré d’appels hors de l’ordre d’arrivée, l’appel suivant prend l’attente la plus longue."}
     source: {name: "FPSOT appointments specification, APT-054; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: appeal-window-anchor
+    kind: term
+    en: {full: "appeal window anchor", definition: "The day from which a third-party appeal window counts under a rule of a profile: the first day of the notice, the first day of a continuous posting, the publication or the notice of the decision."}
+    fr: {full: "point de départ de la fenêtre de recours", definition: "Jour à partir duquel une fenêtre de recours des tiers se compte selon une règle d’un profil : le premier jour de l’avis, le premier jour d’un affichage continu, la publication ou la notification de la décision."}
+    source: {name: "FPSOT permits specification, PRM-091; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
   - id: applicant
     kind: term
     en: {full: "applicant", definition: "The party that an application is about and that applies, alone or through a representative."}
@@ -576,6 +581,11 @@ terms:
     en: {full: "asset", definition: "A thing that a register identifies, such as a vessel, a vehicle, a drone or a firearm."}
     fr: {full: "bien", definition: "Chose qu’un registre identifie, comme un bateau, un véhicule, un drone ou une arme."}
     source: {name: "Changed definition proposed by the FPSOT registry specification, REG-050; same French form", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-11-18"}
+  - id: attached-condition
+    kind: term
+    en: {full: "attached condition", definition: "A clause attached to one permit by a decision, with its legal basis, its kind, its due date, its state, its evidence and its effect."}
+    fr: {full: "condition rattachée", definition: "Libellé rattaché à un permis par une décision, avec son fondement juridique, son genre, son échéance, son état, ses preuves et son effet."}
+    source: {name: "Règlement sur les permis et certificats numéro 699-00-2012, Municipalité de Saint-Amable, article 29.1 e (conditions rattachées au permis); FPSOT permits specification, PRM-051", url: "https://www.st-amable.qc.ca/wp-content/uploads/2025/06/saint-amable-reglement-permis-certificat-699-10-2025-codification.pdf", checked: "2026-12-10"}
   - id: authorization-engine
     kind: term
     en: {full: "authorization engine", definition: "A service that decides whether a subject may take an action on a resource, from policies and relationships, and returns the decision to the service that asks."}
@@ -681,6 +691,11 @@ terms:
     en: {full: "clock", definition: "A period that runs on an application file, such as a service standard or a statutory time limit, which a request can start or suspend."}
     fr: {full: "décompte", definition: "Période qui court sur un dossier de demande, comme une norme de service ou un délai légal, qu’une demande de renseignements peut faire partir ou suspendre."}
     source: {name: "FPSOT applications specification, APP-054; French form approved by the lead on 2026-11-26", url: "https://github.com/fpsot-org/fpsot-spec-applications", checked: "2026-11-26"}
+  - id: close-out
+    kind: term
+    en: {full: "close-out", definition: "The filing that ends a permit with a reason from a closed list, after the gates of a completed permit are met."}
+    fr: {full: "fermeture du permis", definition: "Déclaration qui met fin à un permis avec un motif d’une liste fermée, une fois remplies les conditions d’un permis achevé."}
+    source: {name: "FPSOT permits specification, PRM-039; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
   - id: closure-contest
     kind: term
     en: {full: "closure contest", definition: "The objection of a reporter to a closure as completed, which reopens the issue, or opens a linked issue for another condition."}
@@ -706,6 +721,11 @@ terms:
     en: {full: "commitment", definition: "The salted hash of a sealed filing, which is its entry in the transparency log."}
     fr: {full: "condensé salé", definition: "Condensé salé d’une déclaration cachetée, qui est son entrée dans le journal de transparence."}
     source: {name: "FPSOT registry specification, REG-031, after LOG-031; French form as in the signed records specification, to confirm", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-11-18"}
+  - id: condition-clause
+    kind: term
+    en: {full: "condition clause", definition: "A reusable condition text with its reason, its legal basis and the body that maintains it, which a decision may attach to a permit."}
+    fr: {full: "libellé de condition", definition: "Texte de condition réutilisable avec son motif, son fondement juridique et l’organisme qui le maintient, qu’une décision peut rattacher à un permis."}
+    source: {name: "FPSOT permits specification, PRM-050; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
   - id: confidential-source
     kind: term
     en: {full: "confidential source", definition: "A person who gave information about a possible breach of a law or a by-law, whose identity a body keeps from disclosure."}
@@ -726,6 +746,16 @@ terms:
     en: {full: "conformance statement", definition: "A bidder's structured declaration that says, for each required conformance class, whether its solution meets it."}
     fr: {full: "déclaration de conformité", definition: "Déclaration structurée d'une entreprise soumissionnaire qui indique, pour chaque classe de conformité exigée, si sa solution la respecte."}
     source: {name: "FPSOT wording (no GDT record checked)", url: "https://github.com/fpsot-org/fpsot-spec-procurement", checked: "2026-11-08"}
+  - id: conformity-attestation
+    kind: term
+    en: {full: "conformity attestation", definition: "The document by which a third-party inspector attests the works of a stage, kept by its SHA-256 digest."}
+    fr: {full: "attestation de conformité", definition: "Document par lequel un surveillant de chantier atteste les travaux d’une étape, gardé par son empreinte SHA-256."}
+    source: {name: "FPSOT permits specification, PRM-064; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
+  - id: conformity-window
+    kind: term
+    en: {full: "conformity window", definition: "The period after a works-completed declaration within which a body may contest the conformity of the works, where a profile gives one."}
+    fr: {full: "fenêtre de conformité", definition: "Période après une déclaration d’achèvement des travaux pendant laquelle un organisme peut contester la conformité des travaux, quand un profil en donne une."}
+    source: {name: "FPSOT permits specification, PRM-039; after the French délai de récolement, read in a reproduction, to be verified", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
   - id: content-security-policy
     kind: term
     en: {full: "content security policy", definition: "A response header that tells the browser which sources of scripts, styles and other content a page may use."}
@@ -786,6 +816,11 @@ terms:
     en: {full: "deemed rejection", definition: "A rejection that the law draws from the silence of a body once a time limit passes."}
     fr: {full: "rejet implicite", definition: "Rejet que la loi tire du silence d’un organisme une fois un délai écoulé."}
     source: {name: "Code des relations entre le public et l'administration, article L231-4, read in a reproduction, to be verified; Loi sur l'accès, article 52 (refus réputé)", url: "https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-2.1", checked: "2026-12-07"}
+  - id: deficiency
+    kind: term
+    en: {full: "deficiency", definition: "A breach that an inspection finds, with its code, its provision, its severity, the date by which it must be corrected and what cleared it."}
+    fr: {full: "non-conformité", definition: "Manquement qu’une inspection constate, avec son code, sa disposition, sa gravité, la date à laquelle il doit être corrigé et ce qui l’a levé."}
+    source: {name: "FPSOT permits specification, PRM-070; French form after the audits of the Commission municipale du Québec and of the Ville de Gatineau; French form approved by the lead on 2026-12-11", url: "https://www.cmq.gouv.qc.ca/rapport-audit-gestion-permis-certificats", checked: "2026-12-10"}
   - id: degree-of-automation
     kind: term
     en: {full: "degree of automation", definition: "How much a person took part in a decision, derived from its review steps: fully automated, confirmed by a person or decided by a person."}
@@ -1031,6 +1066,11 @@ terms:
     en: {full: "hold", definition: "A short reservation of a time slot while a person books, with a declared duration, which ends on expiry, cancellation or abandonment."}
     fr: {full: "retenue", definition: "Réservation brève d’une plage horaire pendant qu’une personne réserve, d’une durée déclarée, qui prend fin à l’expiration, à l’annulation ou à l’abandon."}
     source: {name: "FPSOT appointments specification, APT-031; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: holder-view
+    kind: term
+    en: {full: "holder view", definition: "What a permit holder or a representative sees: the outstanding inspections, the open deficiencies and conditions with their dates, the consultations and the clock."}
+    fr: {full: "vue du titulaire", definition: "Ce qu’un titulaire de permis ou un représentant voit : les inspections en attente, les non-conformités et les conditions ouvertes avec leurs échéances, les consultations et le décompte."}
+    source: {name: "FPSOT permits specification, PRM-116; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
   - id: homologation
     kind: term
     en: {full: "homologation", definition: "A step before a tender in which a buyer checks that goods conform to a recognized standard or an established technical specification, and lists those that do."}
@@ -1071,6 +1111,16 @@ terms:
     en: {full: "indexation step", definition: "The record, in a fee schedule, of how one indexed value was set: the rule, the published rate, the cap, the raw result, the deferral and the rounded result."}
     fr: {full: "étape d’indexation", definition: "Inscription, dans un barème de frais, de la façon dont une valeur indexée a été fixée : la règle, le taux publié, le plafond, le résultat brut, le report et le résultat arrondi."}
     source: {name: "FPSOT fees specification, FEE-024; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-fees", checked: "2026-11-21"}
+  - id: inspection-plan
+    kind: term
+    en: {full: "inspection plan", definition: "The list of required stages of a permit with their status, the next expected event and its date, derived at issue and after each amendment."}
+    fr: {full: "plan d’inspection", definition: "Liste des étapes requises d’un permis avec leur état, le prochain événement attendu et sa date, dérivée à la délivrance et après chaque modification."}
+    source: {name: "FPSOT permits specification, PRM-074; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
+  - id: inspection-stage
+    kind: term
+    en: {full: "inspection stage", definition: "A point of the works at which a profile or a permit type asks for an inspection, with its kind, its order and its prerequisites."}
+    fr: {full: "étape d’inspection", definition: "Point des travaux auquel un profil ou un type de permis exige une inspection, avec son genre, son ordre et ses préalables."}
+    source: {name: "FPSOT permits specification, PRM-061; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
   - id: issue
     kind: term
     en: {full: "issue", definition: "The condition in one place that one or more service requests report, which carries the state, the owner and the clock."}
@@ -1091,6 +1141,11 @@ terms:
     en: {full: "keyed pseudonym", definition: "A value that a keyed hash derives from an account or a key, which lets a service count without knowing who the person is."}
     fr: {full: "pseudonyme à clé", definition: "Valeur qu’un hachage à clé tire d’un compte ou d’une clé, et qui permet à un service de compter sans savoir qui est la personne."}
     source: {name: "FPSOT observability specification, OBS-093; FPSOT appointments specification, APT-061 and APT-063", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: lapse
+    kind: term
+    en: {full: "lapse", definition: "The time-driven end of a permit under an automatic inactivity rule of a profile, computed at query time."}
+    fr: {full: "caducité", definition: "Fin par le temps d’un permis selon une règle automatique d’inactivité d’un profil, calculée à la consultation."}
+    source: {name: "FPSOT permits specification, PRM-033; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
   - id: least-distance
     kind: term
     en: {full: "least distance", definition: "The distance that a generalization method keeps, at a minimum, between a published point and each point that a reporter gave."}
@@ -1201,6 +1256,16 @@ terms:
     en: {full: "notice of intent", definition: "A notice that tells a party, before an adverse decision, of the intended decision, its grounds and the complaints against it, with a time to respond."}
     fr: {full: "préavis", definition: "Avis qui informe une partie, avant une décision défavorable, de la décision envisagée, de ses motifs et des plaintes qui la visent, avec un délai pour répondre."}
     source: {name: "FPSOT case specification, CAS-066, after article 5 of the Loi sur la justice administrative; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
+  - id: occupancy-certificate
+    kind: term
+    en: {full: "occupancy certificate", definition: "A separate entitlement that lets a building or a part of it be occupied, linked to its permit by id and never a state of the permit."}
+    fr: {full: "certificat d’occupation", definition: "Droit distinct qui permet d’occuper un bâtiment ou une partie de celui-ci, lié à son permis par son identifiant et jamais un état du permis."}
+    source: {name: "Loi sur l'aménagement et l'urbanisme, RLRQ, c. A-19.1, article 119, paragraphe 3; FPSOT permits specification, PRM-039", url: "https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-19.1", checked: "2026-12-10"}
+  - id: occupancy-certificate-link
+    kind: term
+    en: {full: "occupancy certificate link", definition: "The record that names the permit behind an occupancy certificate and the filing that opened the certificate, since one subject serves several permits over time."}
+    fr: {full: "lien de certificat d’occupation", definition: "Enregistrement qui nomme le permis derrière un certificat d’occupation et la déclaration qui a ouvert le certificat, puisqu’un emplacement visé sert à plusieurs permis au fil du temps."}
+    source: {name: "FPSOT permits specification, PRM-039; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
   - id: omission-reason
     kind: term
     en: {full: "omission reason", definition: "The code that tells why a view leaves a field out, such as a law, an application, a missing value or a destruction."}
@@ -1226,6 +1291,11 @@ terms:
     en: {full: "ownership", definition: "The fullest right a party can hold over an asset, within the limits of the law."}
     fr: {full: "propriété", definition: "Droit le plus complet qu'une partie peut détenir sur un bien, dans les limites de la loi."}
     source: {name: "Grand dictionnaire terminologique", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8365758/droit-de-propriete", checked: "2026-11-02"}
+  - id: parcel-identifier
+    kind: term
+    en: {full: "parcel identifier", definition: "The identifier of a parcel in the scheme of its cadastre, kept in the exact form of its issuer."}
+    fr: {full: "identifiant de parcelle", definition: "Identifiant d’une parcelle dans le schéma de son cadastre, gardé dans la forme exacte de son émetteur."}
+    source: {name: "FPSOT permits specification, PRM-044; Québec says numéro de lot; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
   - id: party
     kind: term
     en: {full: "party", definition: "A person or an organization that a system records, such as one that holds rights or duties in a registry."}
@@ -1256,6 +1326,21 @@ terms:
     en: {full: "performance standard", definition: "The public level of service that a federal body must meet for a fee, under the Service Fees Act."}
     fr: {full: "norme de rendement", definition: "Niveau de service public qu’un organisme fédéral doit respecter pour des frais, selon la Loi sur les frais de service."}
     source: {name: "Loi sur les frais de service, articles 4 to 8 (official French form)", url: "https://laws-lois.justice.gc.ca/fra/lois/S-8.4/TexteComplet.html", checked: "2026-11-21"}
+  - id: permit
+    kind: term
+    en: {full: "permit", definition: "A right that a public body grants for a place, such as to build, demolish, alter, change a use, divide a lot or occupy a building, kept as an entitlement of a register."}
+    fr: {full: "permis", definition: "Droit qu’un organisme public accorde pour un lieu, comme construire, démolir, transformer, changer un usage, lotir ou occuper un bâtiment, tenu comme droit d’un registre."}
+    source: {name: "FPSOT permits specification, PRM-001 and PRM-002; French form after article 119 of the Loi sur l'aménagement et l'urbanisme, RLRQ, c. A-19.1", url: "https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-19.1", checked: "2026-12-10"}
+  - id: permit-subject
+    kind: term
+    en: {full: "permit subject", definition: "The place that a permit covers, as an asset of the register, with its identifiers, its address, its point and its source."}
+    fr: {full: "emplacement visé", definition: "Lieu que vise un permis, comme bien du registre, avec ses identifiants, son adresse, son point et sa source."}
+    source: {name: "FPSOT permits specification, PRM-040; French form after the field emplacement of the open data of Montréal; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
+  - id: permit-type
+    kind: term
+    en: {full: "permit type", definition: "The versioned data of one issuing authority for one kind of permit: its two axes, its required documents, its stages, its clauses and the profile rules it follows."}
+    fr: {full: "type de permis", definition: "Donnée versionnée d’une autorité émettrice pour un genre de permis : ses deux axes, ses documents requis, ses étapes, ses libellés et les règles de profil qu’il suit."}
+    source: {name: "FPSOT permits specification, PRM-020; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
   - id: pleasure-craft-license
     kind: term
     en: {full: "pleasure craft license", definition: "The license that a pleasure craft in scope of the Small Vessel Regulations of Canada must carry."}
@@ -1266,6 +1351,11 @@ terms:
     en: {full: "plugin", definition: "A component that adds a function to a tool, such as a build tool or a linter."}
     fr: {full: "plugiciel", definition: "Composant qui ajoute une fonction à un outil, comme un outil de construction ou un analyseur statique."}
     source: {name: "Office québécois de la langue française, plugiciel; to confirm", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/", checked: "2026-11-18"}
+  - id: point-source
+    kind: term
+    en: {full: "point source", definition: "How the point of a subject was obtained: parcel centroid, address point, street segment, building footprint or placed by staff."}
+    fr: {full: "méthode de géolocalisation", definition: "Façon dont le point d’un emplacement visé a été obtenu : centroïde de la parcelle, point d’adresse, tronçon de rue, empreinte du bâtiment ou placé par le personnel."}
+    source: {name: "FPSOT permits specification, PRM-042; French form after the open data of Montréal; French form approved by the lead on 2026-12-11", url: "https://donnees.montreal.ca/api/3/action/package_show?id=permis-construction", checked: "2026-12-10"}
   - id: pothole
     kind: term
     en: {full: "pothole", definition: "A hole in the surface of a road."}
@@ -1316,6 +1406,11 @@ terms:
     en: {full: "public name", definition: "The neutral name of a service point, which names no program, and which reminders, calendar exports and public displays use."}
     fr: {full: "nom public", definition: "Nom neutre d’un point de service, qui ne nomme aucun programme, et qu’emploient les rappels, les exportations de calendrier et les affichages publics."}
     source: {name: "FPSOT appointments specification, APT-020; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: public-notice
+    kind: term
+    en: {full: "public notice", definition: "A notice that a profile asks a body to publish about an application or a permit, such as a derogation notice or a deposit notice."}
+    fr: {full: "avis public", definition: "Avis qu’un profil demande à un organisme de publier sur une demande ou un permis, comme un avis de dérogation ou un avis de dépôt."}
+    source: {name: "Loi sur l'aménagement et l'urbanisme, RLRQ, c. A-19.1, article 145.6; FPSOT permits specification, PRM-090", url: "https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-19.1", checked: "2026-12-10"}
   - id: publication-level
     kind: term
     en: {full: "publication level", definition: "How precise the public location of a request of a category may be: exact, street segment, area or none."}
@@ -1331,6 +1426,11 @@ terms:
     en: {full: "queue", definition: "The ordered set of tickets of one service point that staff call, with its priority classes and its rules of order."}
     fr: {full: "file d’attente", definition: "Ensemble ordonné des billets d’un point de service que le personnel appelle, avec ses catégories prioritaires et ses règles d’ordre."}
     source: {name: "Grand dictionnaire terminologique, fiche 17484992", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17484992", checked: "2026-11-28"}
+  - id: re-inspection
+    kind: term
+    en: {full: "re-inspection", definition: "An inspection that repeats an earlier inspection of the same stage and names it."}
+    fr: {full: "réinspection", definition: "Inspection qui répète une inspection antérieure de la même étape et la nomme."}
+    source: {name: "FPSOT permits specification, PRM-067; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
   - id: reason-code
     kind: term
     en: {full: "reason code", definition: "The code of a concept of a reason scheme that names one factor of a decision."}
@@ -1476,6 +1576,11 @@ terms:
     en: {full: "review step", definition: "The record of one action of one person on a decision record that a service showed them."}
     fr: {full: "étape de révision", definition: "Enregistrement d'une action d'une personne sur un enregistrement de décision qu'un service lui a présenté."}
     source: {name: "FPSOT decisions specification, DEC-062; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-decisions", checked: "2026-11-15"}
+  - id: revocation
+    kind: term
+    en: {full: "revocation", definition: "The act-driven end of a permit by a filing that rests on a decision record and states its ground."}
+    fr: {full: "révocation", definition: "Fin par acte d’un permis par une déclaration qui repose sur un enregistrement de décision et énonce son motif."}
+    source: {name: "FPSOT permits specification, PRM-038; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
   - id: rounding-rule
     kind: term
     en: {full: "rounding rule", definition: "A rounding method with its step for each band of results and where a result halfway goes."}
@@ -1561,6 +1666,11 @@ terms:
     en: {full: "single-page application", definition: "A web application that loads one page and then renders each view with scripts in the browser."}
     fr: {full: "application monopage", definition: "Application Web qui charge une seule page, puis affiche chaque vue au moyen de scripts dans le navigateur."}
     source: {name: "FPSOT code specification, COD-606; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-code", checked: "2026-11-18"}
+  - id: site-posting
+    kind: term
+    en: {full: "site posting", definition: "A notice posted at the place of the works, where a profile asks for one, with its dates and its evidence."}
+    fr: {full: "affichage sur le chantier", definition: "Avis affiché sur les lieux des travaux, quand un profil l’exige, avec ses dates et sa preuve."}
+    source: {name: "FPSOT permits specification, PRM-090; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
   - id: snow-removal
     kind: term
     en: {full: "snow removal", definition: "The clearing of snow from streets and sidewalks, from plowing to hauling."}
@@ -1571,6 +1681,11 @@ terms:
     en: {full: "stalled case", definition: "An open case that nothing moves, such as one with no open task and no running clock, or one whose tasks or requests all wait past their time, which the service flags."}
     fr: {full: "affaire en souffrance", definition: "Affaire ouverte que rien ne fait avancer, comme une affaire sans tâche ouverte ni décompte en cours, ou dont les tâches ou les demandes attendent toutes au-delà de leur délai, que le service signale."}
     source: {name: "FPSOT case specification, CAS-038; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
+  - id: stalled-permit
+    kind: term
+    en: {full: "stalled permit", definition: "A permit whose works started and that had no inspection and no filing for the period of its profile, which is shorter than the interruption period of its lapse rule."}
+    fr: {full: "permis en souffrance", definition: "Permis dont les travaux ont commencé et qui n’a eu ni inspection ni déclaration pendant la période de son profil, plus courte que la période d’interruption de sa règle de caducité."}
+    source: {name: "FPSOT permits specification, PRM-076, after the stalled case of CAS-038 (affaire en souffrance)", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
   - id: status
     kind: term
     en: {full: "status", definition: "Where one track of the processing of a filing stands, such as its payment, its review or its processing."}
@@ -1591,6 +1706,11 @@ terms:
     en: {full: "style edition", definition: "A named set of formatters and linters, with their versions and settings, that a project adopts as a whole."}
     fr: {full: "édition de style", definition: "Ensemble nommé d’outils de mise en forme et d’analyseurs statiques, avec leurs versions et leurs paramètres, qu’un projet adopte en bloc."}
     source: {name: "FPSOT code specification, COD-018, after the style editions of Rust; French form to confirm", url: "https://github.com/rust-lang/rust/blob/master/src/doc/style-guide/src/editions.md", checked: "2026-11-18"}
+  - id: supervisor-override
+    kind: term
+    en: {full: "supervisor override", definition: "The recorded decision of a supervisor to let a stage pass while a prerequisite stage has not passed, with its reason."}
+    fr: {full: "dérogation du superviseur", definition: "Décision consignée d’un superviseur de laisser une étape réussir alors qu’une étape préalable n’est pas réussie, avec son motif."}
+    source: {name: "FPSOT permits specification, PRM-072; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
   - id: suspension
     kind: term
     en: {full: "suspension", definition: "A stop of a clock for a while, with its reason, its cause and the notice sent, which pauses or restarts the clock as its case type says."}
@@ -1606,6 +1726,11 @@ terms:
     en: {full: "test double", definition: "A component that stands in for a real dependency during a test, such as a component that returns fixed answers."}
     fr: {full: "doublure de test", definition: "Composant qui remplace une dépendance réelle pendant un test, par exemple un composant qui renvoie des réponses fixes."}
     source: {name: "ISTQB Glossary 4.8.1, test double (no GDT record found)", url: "https://glossary.istqb.org/en_US/term/test-double", checked: "2026-11-08"}
+  - id: third-party-inspector
+    kind: term
+    en: {full: "third-party inspector", definition: "A registered agency or a professional, not the body, who inspects a stage and gives an attestation."}
+    fr: {full: "surveillant de chantier", definition: "Agence agréée ou professionnel, non l’organisme, qui inspecte une étape et donne une attestation."}
+    source: {name: "FPSOT permits specification, PRM-064; French form after the law of Québec of 2024 as the Régie du bâtiment describes it; French form approved by the lead on 2026-12-11", url: "https://www.rbq.gouv.qc.ca/salle-de-presse/les-nouvelles/nouvelles-detail/item/2025-04-29-communique-surveillance-des-chantiers-au-quebec-un-comite-dexperts-reuni-pour-elaborer-un-guide-de-bonnes-pratiques/", checked: "2026-12-10"}
   - id: ticket
     kind: term
     en: {full: "ticket", definition: "The code of a walk-in or check-in visit in a queue: a queue code and three digits, which holds no personal data."}
@@ -1741,3 +1866,13 @@ terms:
     en: {full: "working note", definition: "A note of staff on a case, which is not an exhibit and reaches no participant unless someone promotes it."}
     fr: {full: "note de travail", definition: "Note du personnel sur une affaire, qui n’est pas une pièce et ne parvient à aucun participant à moins d’être versée comme pièce."}
     source: {name: "FPSOT case specification, CAS-077; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
+  - id: works-completed-declaration
+    kind: term
+    en: {full: "works-completed declaration", definition: "The filing by which the holder declares that the works are complete, which starts the final-inspection clock and the conformity window of the profile."}
+    fr: {full: "déclaration d’achèvement des travaux", definition: "Acte par lequel le titulaire indique que les travaux sont achevés, qui fait courir le décompte de l’inspection finale et la fenêtre de conformité du profil."}
+    source: {name: "FPSOT permits specification, PRM-034 and PRM-039; after the French déclaration attestant l’achèvement et la conformité des travaux, read in a reproduction, to be verified", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
+  - id: works-started-declaration
+    kind: term
+    en: {full: "works-started declaration", definition: "The filing by which the holder declares the date on which the works started."}
+    fr: {full: "déclaration de début des travaux", definition: "Acte par lequel le titulaire indique la date à laquelle les travaux ont commencé."}
+    source: {name: "FPSOT permits specification, PRM-034; after the French déclaration d’ouverture de chantier, read in a reproduction, to be verified", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}

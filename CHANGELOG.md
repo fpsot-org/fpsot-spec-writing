@@ -6,6 +6,12 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [0.2.16] - 2026-12-11
+
+### Added
+
+- The terms of the permits specification (27 terms).
+
 ## [0.2.15] - 2026-12-10
 
 ### Added
