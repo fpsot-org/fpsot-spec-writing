@@ -6,6 +6,12 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [0.2.17] - 2026-12-14
+
+### Added
+
+- The terms of the integrations specification (21 terms).
+
 ## [0.2.16] - 2026-12-11
 
 ### Added
