@@ -526,6 +526,16 @@ terms:
     en: {full: "acting party", definition: "The party who does an act on an application file, recorded apart from the party whose file it is."}
     fr: {full: "partie agissante", definition: "Partie qui fait un acte sur un dossier de demande, consignée séparément de la partie à qui appartient le dossier."}
     source: {name: "FPSOT applications specification, APP-071; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-applications", checked: "2026-11-26"}
+  - id: action-trigger
+    kind: term
+    en: {full: "action trigger", definition: "A hook of the OpenCRVS country configuration that receives the record document of an action and may pause the workflow until a dedicated client accepts or rejects."}
+    fr: {full: "déclencheur d’action", definition: "Crochet de la configuration nationale d’OpenCRVS qui reçoit le document d’enregistrement d’une action et peut suspendre le flux jusqu’à ce qu’un client dédié accepte ou rejette."}
+    source: {name: "FPSOT integrations specification, INT-072; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
+  - id: adapter
+    kind: term
+    en: {full: "adapter", definition: "The component that connects an FPSOT service to one outside product or interface, follows a pin and maps the product onto the rules of the FPSOT specifications."}
+    fr: {full: "adaptateur", definition: "Composant qui relie un service FPSOT à un produit ou à une interface externe, suit une épingle et met le produit en correspondance avec les règles des spécifications FPSOT."}
+    source: {name: "FPSOT integrations specification, INT-001; the fees specification's provider adapter is the payment case; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
   - id: adjournment
     kind: term
     en: {full: "adjournment", definition: "The putting off of a session of a hearing to a later session, with who asked and why."}
@@ -621,6 +631,11 @@ terms:
     en: {full: "calendar export", definition: "An iCalendar file of one booking, with a stable UID and a SEQUENCE that grows with each change."}
     fr: {full: "exportation de calendrier", definition: "Fichier iCalendar d’un rendez-vous, avec un UID stable et une SEQUENCE qui croît à chaque modification."}
     source: {name: "FPSOT appointments specification, APT-074; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: callback
+    kind: term
+    en: {full: "callback", definition: "An HTTP message that a product sends to an adapter to signal a change, often called a webhook; a hint that the adapter verifies and follows with a read of the object."}
+    fr: {full: "appel de retour", definition: "Message HTTP qu’un produit envoie à un adaptateur pour signaler un changement, souvent appelé webhook; indice que l’adaptateur vérifie et fait suivre d’une relecture de l’objet."}
+    source: {name: "FPSOT integrations specification, INT-012; the fees specification's provider notification is the signed payment case; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
   - id: card-data
     kind: term
     en: {full: "card data", definition: "The card number, the security code, the expiry date, the track data and the PIN of a payment card."}
@@ -666,6 +681,11 @@ terms:
     en: {full: "checkpoint", definition: "A short signed statement of the size and the root hash of a transparency log at one moment."}
     fr: {full: "point de contrôle", definition: "Court énoncé signé de la taille et du condensé racine d'un journal de transparence à un moment donné."}
     source: {name: "C2SP tlog-checkpoint v1.1.0; the French form follows fpsot-spec-observability (no GDT record found for this sense)", url: "https://github.com/C2SP/C2SP/blob/b2dd9892338af7009733a4575a6da05811ffae6c/tlog-checkpoint.md", checked: "2026-11-11"}
+  - id: civil-registration
+    kind: term
+    en: {full: "civil registration", definition: "The recording of births, deaths and other vital events by a registrar, which an adapter notifies, receives triggers from or reads."}
+    fr: {full: "état civil", definition: "Enregistrement des naissances, des décès et des autres faits d’état civil par un registraire, qu’un adaptateur notifie, dont il reçoit des déclencheurs ou qu’il lit."}
+    source: {name: "Directeur de l’état civil du Québec; FPSOT integrations specification, INT-070", url: "https://www.quebec.ca/famille-et-soutien-aux-personnes/grossesse-parentalite/demarches-nouveaux-parents/declarer-naissance", checked: "2026-12-12"}
   - id: claims-route
     kind: term
     en: {full: "claims route", definition: "Where and how a person claims damages from a public body, with the notice period and the event that starts it, which a service request never replaces."}
@@ -771,6 +791,16 @@ terms:
     en: {full: "counterfactual value", definition: "The exact value of a factor at which a reason would stop applying, with the other facts unchanged."}
     fr: {full: "valeur contrefactuelle", definition: "Valeur exacte d'un facteur à laquelle un motif cesserait de s'appliquer, les autres faits restant les mêmes."}
     source: {name: "Wachter, Mittelstadt and Russell, Counterfactual Explanations without Opening the Black Box; French form to confirm", url: "https://arxiv.org/abs/1711.00399v2", checked: "2026-11-15"}
+  - id: country-configuration
+    kind: term
+    en: {full: "country configuration", definition: "The repository that an OpenCRVS deployment forks, which holds its event types, declaration field ids, scopes, triggers and language columns."}
+    fr: {full: "configuration nationale", definition: "Dépôt qu’un déploiement OpenCRVS dérive, qui tient ses types d’événement, ses identifiants de champ de déclaration, ses portées, ses déclencheurs et ses colonnes de langue."}
+    source: {name: "FPSOT integrations specification, INT-070; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
+  - id: dataset
+    kind: term
+    en: {full: "dataset", definition: "A dcat:Dataset that describes one declared export, with one distribution per format."}
+    fr: {full: "jeu de données", definition: "dcat:Dataset qui décrit une exportation déclarée, avec une distribution par format."}
+    source: {name: "Données Québec, créer un jeu de données; FPSOT integrations specification, INT-092", url: "https://www.donneesquebec.ca/creer-un-jeu-de-donnees/", checked: "2026-12-12"}
   - id: date-stamp
     kind: term
     en: {full: "date stamp", definition: "The mark that a body puts on a paper document when it arrives, which may hold a date only, or a time to the minute."}
@@ -846,6 +876,11 @@ terms:
     en: {full: "destruction filing", definition: "A filing that destroys the content and the salt of every earlier filing that holds a value that a law or an order targets, and leaves tombstones."}
     fr: {full: "déclaration de destruction", definition: "Déclaration qui détruit le contenu et le sel de déclarations antérieures en vertu d’une loi ou d’une ordonnance, et laisse des traces de destruction."}
     source: {name: "FPSOT registry specification, REG-093; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-11-18"}
+  - id: disbursement
+    kind: term
+    en: {full: "disbursement", definition: "A payer-side payment of a benefit to a person, whose status an adapter maps onto the payment status of the fees specification."}
+    fr: {full: "versement", definition: "Paiement d’une prestation à une personne du côté payeur, dont l’état est mis en correspondance par un adaptateur avec l’état de paiement de la spécification sur les frais."}
+    source: {name: "FPSOT integrations specification, INT-083; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
   - id: disclosure
     kind: term
     en: {full: "disclosure", definition: "The act of giving a participant an exhibit or a rendition of it, which the case logs with the instant, the channel and the actor."}
@@ -996,6 +1031,11 @@ terms:
     en: {full: "form definition", definition: "One version of a form: its canonical address, its business version, its status, its questions and the JSON Schema that its answers meet."}
     fr: {full: "définition de formulaire", definition: "Version d’un formulaire : son adresse canonique, sa version métier, son statut, ses questions et le schéma JSON que respectent ses réponses."}
     source: {name: "FPSOT applications specification, APP-020, after the Questionnaire of HL7 FHIR R5; French form to confirm", url: "https://hl7.org/fhir/R5/questionnaire.html", checked: "2026-11-23"}
+  - id: form-owner
+    kind: term
+    en: {full: "form owner", definition: "A product that authors and stores forms and exposes their definitions and submissions read-only to an adapter."}
+    fr: {full: "propriétaire du formulaire", definition: "Produit qui rédige et stocke des formulaires et n’expose leurs définitions et leurs soumissions qu’en lecture à un adaptateur."}
+    source: {name: "FPSOT integrations specification, INT-040, INT-050, INT-060; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
   - id: formatter
     kind: term
     en: {full: "formatter", definition: "A tool that rewrites source code into one fixed layout."}
@@ -1006,6 +1046,11 @@ terms:
     en: {full: "framework", definition: "A body of code that calls the code of an application and gives it a structure, such as Quarkus."}
     fr: {full: "cadriciel", definition: "Ensemble de code qui appelle le code d’une application et lui donne une structure, comme Quarkus."}
     source: {name: "Office québécois de la langue française, cadriciel; to confirm", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/", checked: "2026-11-18"}
+  - id: frequency-crosswalk
+    kind: term
+    en: {full: "frequency crosswalk", definition: "The mapping between the FPSOT refresh value, the frequency authority list of the European Union and the frequency codes of each portal."}
+    fr: {full: "table de correspondance des fréquences", definition: "Correspondance entre la valeur de rafraîchissement FPSOT, la liste d’autorité des fréquences de l’Union européenne et les codes de fréquence de chaque portail."}
+    source: {name: "FPSOT integrations specification, INT-096; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
   - id: frozen-corpus
     kind: term
     en: {full: "frozen corpus", definition: "A set of test cases with expected results that nobody changes once its rule version is in force."}
@@ -1041,6 +1086,11 @@ terms:
     en: {full: "group slot", definition: "A time slot whose capacity holds several bookings, and which counts once against each of its resources."}
     fr: {full: "plage horaire de groupe", definition: "Plage horaire dont la capacité contient plusieurs rendez-vous, et qui compte une seule fois pour chacune de ses ressources."}
     source: {name: "FPSOT appointments specification, APT-032; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: harvesting
+    kind: term
+    en: {full: "harvesting", definition: "The reading of a DCAT catalog by another portal that copies its datasets, with Hydra paging and a modified_since filter."}
+    fr: {full: "moissonnage", definition: "Lecture d’un catalogue DCAT par un autre portail qui en copie les jeux de données, avec la pagination Hydra et un filtre modified_since."}
+    source: {name: "Guides de data.gouv.fr, comprendre le moissonnage; FPSOT integrations specification, INT-091", url: "https://guides.data.gouv.fr/", checked: "2026-12-12"}
   - id: hearing
     kind: term
     en: {full: "hearing", definition: "A sitting at which a body hears the participants of one or more cases, in one or more sessions."}
@@ -1121,6 +1171,16 @@ terms:
     en: {full: "inspection stage", definition: "A point of the works at which a profile or a permit type asks for an inspection, with its kind, its order and its prerequisites."}
     fr: {full: "étape d’inspection", definition: "Point des travaux auquel un profil ou un type de permis exige une inspection, avec son genre, son ordre et ses préalables."}
     source: {name: "FPSOT permits specification, PRM-061; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
+  - id: integration-note
+    kind: term
+    en: {full: "integration note", definition: "A page of the integrations specification about one outside target: an adapter contract, a mapping onto the rules of the other specifications and conformance remarks."}
+    fr: {full: "note d’intégration", definition: "Page de la spécification sur les intégrations portant sur une cible externe : un contrat d’adaptateur, une correspondance avec les règles des autres spécifications et des remarques de conformité."}
+    source: {name: "FPSOT integrations specification, INT-001; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
+  - id: integration-target
+    kind: term
+    en: {full: "integration target", definition: "An outside product or interface that one page of the integrations specification covers and pins."}
+    fr: {full: "cible d’intégration", definition: "Produit ou interface externe qu’une page de la spécification sur les intégrations couvre et épingle."}
+    source: {name: "FPSOT integrations specification, INT-002; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
   - id: issue
     kind: term
     en: {full: "issue", definition: "The condition in one place that one or more service requests report, which carries the state, the owner and the clock."}
@@ -1191,6 +1251,11 @@ terms:
     en: {full: "long-term support", definition: "A release line that its publisher fixes for a stated, longer period than other releases."}
     fr: {full: "soutien à long terme", definition: "Branche de versions que son éditeur corrige pendant une période annoncée, plus longue que pour les autres versions."}
     source: {name: "Quarkus releases, for the English form; French form to confirm", url: "https://quarkus.io/releases/", checked: "2026-11-18"}
+  - id: lossy-transform
+    kind: term
+    en: {full: "lossy transform", definition: "A transform between a JSON Schema and the form model of a product that drops features, which the adapter declares with the list of what does not cross."}
+    fr: {full: "transformation avec perte", definition: "Transformation entre un schéma JSON et le modèle de formulaire d’un produit qui abandonne des fonctions, que l’adaptateur déclare avec la liste de ce qui ne passe pas."}
+    source: {name: "FPSOT integrations specification, INT-061; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
   - id: low-materiality-fee
     kind: term
     en: {full: "low-materiality fee", definition: "A federal fee that the Low-materiality Fees Regulations exclude from sections 3 to 18 of the Service Fees Act, such as a fee below $51."}
@@ -1271,6 +1336,11 @@ terms:
     en: {full: "omission reason", definition: "The code that tells why a view leaves a field out, such as a law, an application, a missing value or a destruction."}
     fr: {full: "motif d’omission", definition: "Code qui dit pourquoi une vue omet un champ, comme une loi, une demande, une valeur absente ou une destruction."}
     source: {name: "FPSOT registry specification, REG-073, after BODS 0.4; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-11-18"}
+  - id: open-data
+    kind: term
+    en: {full: "open data", definition: "Data that a body publishes under an open license for anyone to reuse, as a declared export of an FPSOT specification."}
+    fr: {full: "données ouvertes", definition: "Données qu’un organisme publie sous une licence ouverte pour que quiconque les réutilise, comme exportation déclarée d’une spécification FPSOT."}
+    source: {name: "Données Québec, lignes directrices sur la diffusion de données ouvertes; FPSOT integrations specification, INT-090", url: "https://www.donneesquebec.ca/lignes-directrices-sur-la-diffusion-de-donnees-ouvertes/", checked: "2026-12-12"}
   - id: open311-facade
     kind: term
     en: {full: "Open311 facade", definition: "An interface that serves service requests in the form of Open311 GeoReport v2, mapped from the records of the service."}
@@ -1296,6 +1366,11 @@ terms:
     en: {full: "parcel identifier", definition: "The identifier of a parcel in the scheme of its cadastre, kept in the exact form of its issuer."}
     fr: {full: "identifiant de parcelle", definition: "Identifiant d’une parcelle dans le schéma de son cadastre, gardé dans la forme exacte de son émetteur."}
     source: {name: "FPSOT permits specification, PRM-044; Québec says numéro de lot; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
+  - id: participatory-process
+    kind: term
+    en: {full: "participatory process", definition: "A Decidim space that an administrator creates, with its dates, phases and components, into which an adapter posts proposals."}
+    fr: {full: "processus participatif", definition: "Espace Decidim qu’un administrateur crée, avec ses dates, ses phases et ses composants, dans lequel un adaptateur publie des propositions."}
+    source: {name: "Decidim, locale fr-CA of decidim-core; FPSOT integrations specification, INT-101", url: "https://github.com/decidim/decidim/tree/v0.32.3/decidim-core/config/locales", checked: "2026-12-12"}
   - id: party
     kind: term
     en: {full: "party", definition: "A person or an organization that a system records, such as one that holds rights or duties in a registry."}
@@ -1341,6 +1416,11 @@ terms:
     en: {full: "permit type", definition: "The versioned data of one issuing authority for one kind of permit: its two axes, its required documents, its stages, its clauses and the profile rules it follows."}
     fr: {full: "type de permis", definition: "Donnée versionnée d’une autorité émettrice pour un genre de permis : ses deux axes, ses documents requis, ses étapes, ses libellés et les règles de profil qu’il suit."}
     source: {name: "FPSOT permits specification, PRM-020; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
+  - id: pin
+    kind: term
+    en: {full: "pin", definition: "The record of a product, its tag, its full commit, the date read, its license and the endpoints used, which a page quotes and an adapter follows."}
+    fr: {full: "épingle", definition: "Enregistrement d’un produit, de son étiquette, de son commit complet, de la date de lecture, de sa licence et des points d’accès employés, que cite une page et que suit un adaptateur."}
+    source: {name: "FPSOT integrations specification, INT-011; after the GDT entry épingler for the software sense of pin; French form approved by the lead on 2026-12-14", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/", checked: "2026-12-13"}
   - id: pleasure-craft-license
     kind: term
     en: {full: "pleasure craft license", definition: "The license that a pleasure craft in scope of the Small Vessel Regulations of Canada must carry."}
@@ -1431,6 +1511,11 @@ terms:
     en: {full: "re-inspection", definition: "An inspection that repeats an earlier inspection of the same stage and names it."}
     fr: {full: "réinspection", definition: "Inspection qui répète une inspection antérieure de la même étape et la nomme."}
     source: {name: "FPSOT permits specification, PRM-067; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
+  - id: read-adapter
+    kind: term
+    en: {full: "read adapter", definition: "An adapter that reads form descriptors and submissions at a product into form definitions and sealed answers, and writes nothing to the product."}
+    fr: {full: "adaptateur en lecture", definition: "Adaptateur qui lit les descripteurs de formulaire et les soumissions chez un produit en définitions de formulaire et en réponses scellées, et n’écrit rien dans le produit."}
+    source: {name: "FPSOT integrations specification, INT-040; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
   - id: reason-code
     kind: term
     en: {full: "reason code", definition: "The code of a concept of a reason scheme that names one factor of a decision."}
@@ -1511,6 +1596,11 @@ terms:
     en: {full: "remission", definition: "A decision under a law to forgive or return all or part of an amount that a payer owed, such as after a missed performance standard."}
     fr: {full: "remise", definition: "Décision prise en vertu d’une loi de renoncer à tout ou partie d’une somme due, ou de la rendre, comme après une norme de rendement non respectée."}
     source: {name: "Loi sur les frais de service, article 7 (official French form), approved by the lead", url: "https://laws-lois.justice.gc.ca/fra/lois/S-8.4/TexteComplet.html", checked: "2026-11-21"}
+  - id: renderer
+    kind: term
+    en: {full: "renderer", definition: "A front-end component that lays out and validates a form definition and exchanges nothing with an outside product."}
+    fr: {full: "moteur de rendu", definition: "Composant d’interface qui met en page et valide une définition de formulaire et n’échange rien avec un produit externe."}
+    source: {name: "FPSOT integrations specification, INT-030; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
   - id: replay
     kind: term
     en: {full: "replay", definition: "Applying the stated changes of completed filings in order, to rebuild the state of a register."}
@@ -1661,6 +1751,11 @@ terms:
     en: {full: "settlement", definition: "The fact that a payout carried the funds of a successful payment attempt to the account of the body."}
     fr: {full: "réception des fonds", definition: "Fait qu’un versement a porté les fonds d’une tentative de paiement réussie au compte de l’organisme."}
     source: {name: "FPSOT fees specification, FEE-044; French form approved by the lead on 2026-11-22", url: "https://github.com/fpsot-org/fpsot-spec-fees", checked: "2026-11-21"}
+  - id: signature-profile
+    kind: term
+    en: {full: "signature profile", definition: "The declared way a benefits adapter signs its messages: an Ed25519 envelope signature, an RSA envelope signature or a detached JWS, with published keys."}
+    fr: {full: "profil de signature", definition: "Façon déclarée dont un adaptateur de prestations signe ses messages : signature d’enveloppe Ed25519, signature d’enveloppe RSA ou JWS détaché, avec des clés publiées."}
+    source: {name: "FPSOT integrations specification, INT-081; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
   - id: single-page-application
     kind: term
     en: {full: "single-page application", definition: "A web application that loads one page and then renders each view with scripts in the browser."}
@@ -1676,6 +1771,11 @@ terms:
     en: {full: "snow removal", definition: "The clearing of snow from streets and sidewalks, from plowing to hauling."}
     fr: {full: "déneigement", definition: "Enlèvement de la neige des rues et des trottoirs, du déblaiement au transport."}
     source: {name: "Grand dictionnaire terminologique, déneigement (English: snow removal, snow clearing)", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/19019101/deneigement", checked: "2026-12-08"}
+  - id: social-registry
+    kind: term
+    en: {full: "social registry", definition: "A registry of persons and households for social programs, served or read through the DCI registry interface."}
+    fr: {full: "registre social", definition: "Registre des personnes et des ménages pour les programmes sociaux, servi ou lu par l’interface de registre DCI."}
+    source: {name: "FPSOT integrations specification, INT-084; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
   - id: stalled-case
     kind: term
     en: {full: "stalled case", definition: "An open case that nothing moves, such as one with no open task and no running clock, or one whose tasks or requests all wait past their time, which the service flags."}
@@ -1716,6 +1816,11 @@ terms:
     en: {full: "suspension", definition: "A stop of a clock for a while, with its reason, its cause and the notice sent, which pauses or restarts the clock as its case type says."}
     fr: {full: "suspension", definition: "Arrêt temporaire d’un décompte, avec son motif, sa cause et l’avis envoyé, qui met le décompte en pause ou le fait repartir selon son type d’affaire."}
     source: {name: "FPSOT case specification, CAS-062 and CAS-064; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
+  - id: system-of-record
+    kind: term
+    en: {full: "system of record", definition: "The FPSOT service that keeps the record a sibling rule requires, such as the notification record or the sealed answers, which no outside product holds alone."}
+    fr: {full: "système de référence", definition: "Service FPSOT qui garde l’enregistrement qu’une règle sœur exige, comme l’enregistrement de notification ou les réponses scellées, qu’aucun produit externe ne détient seul."}
+    source: {name: "FPSOT integrations specification, INT-010; Québec usage; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
   - id: tenancy
     kind: term
     en: {full: "tenancy", definition: "How an owner group holds its interest: sole, joint or in common."}
