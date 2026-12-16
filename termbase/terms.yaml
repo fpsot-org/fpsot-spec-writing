@@ -716,6 +716,11 @@ terms:
     en: {full: "close-out", definition: "The filing that ends a permit with a reason from a closed list, after the gates of a completed permit are met."}
     fr: {full: "fermeture du permis", definition: "Déclaration qui met fin à un permis avec un motif d’une liste fermée, une fois remplies les conditions d’un permis achevé."}
     source: {name: "FPSOT permits specification, PRM-039; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
+  - id: closure-coding
+    kind: term
+    en: {full: "closure coding", definition: "The table that maps each code a body sets on a closed file, as a label or an annotation, to its closure reason."}
+    fr: {full: "codage de la fermeture", definition: "Table qui fait correspondre chaque code qu’un organisme pose sur un dossier fermé, comme étiquette ou annotation, à son motif de fermeture."}
+    source: {name: "FPSOT integrations specification, INT-055; French form approved by the lead on 2026-12-16", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-16"}
   - id: closure-contest
     kind: term
     en: {full: "closure contest", definition: "The objection of a reporter to a closure as completed, which reopens the issue, or opens a linked issue for another condition."}
@@ -723,9 +728,9 @@ terms:
     source: {name: "FPSOT service requests specification, SRQ-048; French form approved by the lead on 2026-12-10", url: "https://github.com/fpsot-org/fpsot-spec-service-requests", checked: "2026-12-09"}
   - id: closure-reason
     kind: term
-    en: {full: "closure reason", definition: "One code of a closed list that says why an issue closed, such as completed, duplicate or unable to locate."}
-    fr: {full: "motif de fermeture", definition: "Code d’une liste fermée qui dit pourquoi un problème signalé a été fermé, comme travaux faits, doublon ou introuvable."}
-    source: {name: "FPSOT service requests specification, SRQ-042, after the closure reasons of CAS-034; French form approved by the lead on 2026-12-10", url: "https://github.com/fpsot-org/fpsot-spec-service-requests", checked: "2026-12-09"}
+    en: {full: "closure reason", definition: "One code of a closed list that says why an issue, a case or an application file closed, such as completed, duplicate or no response."}
+    fr: {full: "motif de fermeture", definition: "Code d’une liste fermée qui dit pourquoi un problème signalé, une affaire ou un dossier de demande a été fermé, comme travaux faits, doublon ou absence de réponse."}
+    source: {name: "FPSOT service requests specification, SRQ-042, after the closure reasons of CAS-034, and applications specification, APP-039; French form approved by the lead on 2026-12-10", url: "https://github.com/fpsot-org/fpsot-spec-service-requests", checked: "2026-12-09"}
   - id: closure-sub-reason
     kind: term
     en: {full: "closure sub-reason", definition: "A code from a list of a profile that refines a closure reason, such as private property under not responsible."}
@@ -841,6 +846,11 @@ terms:
     en: {full: "deemed acceptance", definition: "An acceptance that the law draws from the silence of a body once a time limit passes."}
     fr: {full: "acceptation implicite", definition: "Acceptation que la loi tire du silence d’un organisme une fois un délai écoulé."}
     source: {name: "Code des relations entre le public et l'administration, article L231-1, read in a reproduction, to be verified", url: "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000031366350/", checked: "2026-12-07"}
+  - id: deemed-decision
+    kind: term
+    en: {full: "deemed decision", definition: "A decision that the law draws from the silence of a body once a time limit passes, recorded with the mark deemed."}
+    fr: {full: "décision réputée", definition: "Décision que la loi tire du silence d’un organisme une fois un délai écoulé, consignée avec la marque deemed."}
+    source: {name: "FPSOT decisions specification, DEC-049; French form approved by the lead on 2026-12-16", url: "https://github.com/fpsot-org/fpsot-spec-decisions", checked: "2026-12-16"}
   - id: deemed-rejection
     kind: term
     en: {full: "deemed rejection", definition: "A rejection that the law draws from the silence of a body once a time limit passes."}
@@ -1116,6 +1126,11 @@ terms:
     en: {full: "hold", definition: "A short reservation of a time slot while a person books, with a declared duration, which ends on expiry, cancellation or abandonment."}
     fr: {full: "retenue", definition: "Réservation brève d’une plage horaire pendant qu’une personne réserve, d’une durée déclarée, qui prend fin à l’expiration, à l’annulation ou à l’abandon."}
     source: {name: "FPSOT appointments specification, APT-031; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: holder-declaration
+    kind: term
+    en: {full: "holder declaration", definition: "A filing that records a fact that a party of an entitlement declares, such as the start of works, and changes no row."}
+    fr: {full: "déclaration du titulaire", definition: "Acte qui consigne un fait qu’une partie d’un droit déclare, comme le début des travaux, et qui ne modifie aucune ligne."}
+    source: {name: "FPSOT registry specification, REG-035; French form approved by the lead on 2026-12-16", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-12-16"}
   - id: holder-view
     kind: term
     en: {full: "holder view", definition: "What a permit holder or a representative sees: the outstanding inspections, the open deficiencies and conditions with their dates, the consultations and the clock."}
@@ -1261,6 +1276,11 @@ terms:
     en: {full: "low-materiality fee", definition: "A federal fee that the Low-materiality Fees Regulations exclude from sections 3 to 18 of the Service Fees Act, such as a fee below $51."}
     fr: {full: "frais de faible importance", definition: "Frais fédéraux que le Règlement sur les frais de faible importance soustrait aux articles 3 à 18 de la Loi sur les frais de service, comme des frais inférieurs à 51 $."}
     source: {name: "Loi sur les frais de service, article 22 (official French form)", url: "https://laws-lois.justice.gc.ca/fra/lois/S-8.4/TexteComplet.html", checked: "2026-11-21"}
+  - id: main-target
+    kind: term
+    en: {full: "main target", definition: "The service-level target that gives an issue its expected date: the target that stops at closed-completed, or the only target of its category."}
+    fr: {full: "cible principale", definition: "Cible de niveau de service qui donne sa date prévue à un problème signalé : la cible qui s’arrête à closed-completed, ou la seule cible de sa catégorie."}
+    source: {name: "FPSOT service requests specification, SRQ-063; French form approved by the lead on 2026-12-16", url: "https://github.com/fpsot-org/fpsot-spec-service-requests", checked: "2026-12-16"}
   - id: manage-link
     kind: term
     en: {full: "manage link", definition: "A link on a domain of the body that opens one booking only, to change or cancel it, and that expires."}
@@ -1451,6 +1471,11 @@ terms:
     en: {full: "pre-queue", definition: "The people who wait in a virtual waiting room before a scheduled opening, who get a random order at the opening."}
     fr: {full: "préfile", definition: "Personnes qui attendent dans une salle d’attente virtuelle avant une ouverture planifiée, et qui reçoivent un ordre aléatoire à l’heure d’ouverture."}
     source: {name: "FPSOT appointments specification, APT-061; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: presumed-receipt
+    kind: term
+    en: {full: "presumed receipt", definition: "The arrival of a notice that a profile presumes after a period on a channel, where its law does so."}
+    fr: {full: "réception présumée", definition: "Arrivée d’un avis qu’un profil présume après un délai sur un canal, là où sa loi le fait."}
+    source: {name: "FPSOT appointments specification, APT-046; French form approved by the lead on 2026-12-16", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-16"}
   - id: principal-reason
     kind: term
     en: {full: "principal reason", definition: "A reason that drove the result of a decision more than the others, of which a notice gives at most four."}
@@ -1561,6 +1586,11 @@ terms:
     en: {full: "referral", definition: "The sending of an issue to another body that is competent, which closes the issue at the sending body and tells the reporter."}
     fr: {full: "renvoi", definition: "Envoi d’un problème signalé à un autre organisme compétent, qui ferme le problème chez l’organisme qui l’envoie et en avise l’auteur."}
     source: {name: "FPSOT service requests specification, SRQ-054, after article L114-2 of the code des relations entre le public et l'administration, read in a reproduction, to be verified; French form approved by the lead on 2026-12-10", url: "https://github.com/fpsot-org/fpsot-spec-service-requests", checked: "2026-12-09"}
+  - id: refresh-frequency
+    kind: term
+    en: {full: "refresh frequency", definition: "How often a body updates an open data export, as a duration or as one of the codes as-needed, irregular and not-planned."}
+    fr: {full: "fréquence de rafraîchissement", definition: "Fréquence à laquelle un organisme met à jour une exportation en données ouvertes, comme durée ou comme l’un des codes as-needed, irregular et not-planned."}
+    source: {name: "FPSOT permits specification, PRM-100, and service requests specification, SRQ-084; French form approved by the lead on 2026-12-16", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-16"}
   - id: refund
     kind: term
     en: {full: "refund", definition: "Money that goes back to a payer because the body should not keep it, such as a fee for a service that it did not provide."}
