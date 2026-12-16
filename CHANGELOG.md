@@ -6,6 +6,16 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [0.2.18] - 2026-12-16
+
+### Added
+
+- The terms of the consolidation round of the application specifications (6 terms): closure coding, deemed decision, holder declaration, main target, presumed receipt and refresh frequency.
+
+### Changed
+
+- The closure reason now covers a case and an application file as well as an issue.
+
 ## [0.2.17] - 2026-12-14
 
 ### Added
