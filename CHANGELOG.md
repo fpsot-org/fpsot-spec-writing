@@ -6,6 +6,12 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [0.2.19] - 2026-12-25
+
+### Added
+
+- The terms of the capability specification (14 terms): capability, capability id, block, Quarkus extension, extension capability name, port, provider type, consumer type, assembly, reference assembly, deployment mode, override route, outbox and open-source software steward.
+
 ## [0.2.18] - 2026-12-16
 
 ### Added

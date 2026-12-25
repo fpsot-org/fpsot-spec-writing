@@ -586,6 +586,11 @@ terms:
     en: {full: "appointment", definition: "A time and a place, or a channel, at which a public body agrees to serve one person for one service."}
     fr: {full: "rendez-vous", definition: "Moment et lieu, ou canal, auxquels un organisme public convient de servir une personne pour un service."}
     source: {name: "Grand dictionnaire terminologique, fiche 8352709", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8352709", checked: "2026-11-28"}
+  - id: assembly
+    kind: term
+    en: {full: "assembly", definition: "The Quarkus application that an adopter builds from the blocks of one or more capabilities, whose build answers every question of composition."}
+    fr: {full: "assemblage", definition: "Application Quarkus qu’un adoptant construit à partir des blocs d’une ou de plusieurs capacités, et dont la construction répond à chaque question de composition."}
+    source: {name: "FPSOT capability specification, CAP-302; French form approved by the lead on 2026-12-25", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-24"}
   - id: asset
     kind: term
     en: {full: "asset", definition: "A thing that a register identifies, such as a vessel, a vehicle, a drone or a firearm."}
@@ -611,6 +616,11 @@ terms:
     en: {full: "beneficial owner", definition: "A person who in the end owns or controls a business, as a register of beneficial owners records them."}
     fr: {full: "bénéficiaire effectif", definition: "Personne qui, au bout du compte, possède ou contrôle une entreprise, telle qu’un registre des bénéficiaires l’inscrit."}
     source: {name: "French law uses bénéficiaire effectif; Québec uses bénéficiaire ultime. Both to confirm", url: "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/demarrer-entreprise/immatriculer-constituer-entreprise/nouvelles-obligations-transparence", checked: "2026-11-18"}
+  - id: block
+    kind: term
+    en: {full: "block", definition: "One module of a capability, a Quarkus extension or a plain-Java module, that an adopter takes or leaves on its own."}
+    fr: {full: "bloc", definition: "Module d’une capacité, extension Quarkus ou module Java ordinaire, qu’un adoptant prend ou laisse séparément."}
+    source: {name: "FPSOT capability specification, CAP-100; French form approved by the lead on 2026-12-25", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-24"}
   - id: booking
     kind: term
     en: {full: "booking", definition: "The record of one appointment, from the hold or the booking to its outcome, with its reference, its time, its zone and its states."}
@@ -636,6 +646,16 @@ terms:
     en: {full: "callback", definition: "An HTTP message that a product sends to an adapter to signal a change, often called a webhook; a hint that the adapter verifies and follows with a read of the object."}
     fr: {full: "appel de retour", definition: "Message HTTP qu’un produit envoie à un adaptateur pour signaler un changement, souvent appelé webhook; indice que l’adaptateur vérifie et fait suivre d’une relecture de l’objet."}
     source: {name: "FPSOT integrations specification, INT-012; the fees specification's provider notification is the signed payment case; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
+  - id: capability
+    kind: term
+    en: {full: "capability", definition: "A versioned set of models, rules, contracts and software for exactly one public-sector function, identified by one id, delivered as libraries first and adoptable in parts."}
+    fr: {full: "capacité", definition: "Ensemble versionné de modèles, de règles, de contrats et de logiciels pour exactement une fonction du secteur public, identifié par un seul identifiant, livré d’abord comme bibliothèques et adoptable par parties."}
+    source: {name: "FPSOT capability specification, CAP-001; French form approved by the lead on 2026-12-25", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-24"}
+  - id: capability-id
+    kind: term
+    en: {full: "capability id", definition: "The lowercase identifier of a capability, which names its repository, its artifacts, its root package, its configuration prefix, its REST path segment and its database schema."}
+    fr: {full: "identifiant de capacité", definition: "Identifiant en minuscules d’une capacité, qui nomme son dépôt, ses artefacts, son paquet racine, son préfixe de configuration, son segment de chemin REST et son schéma de base de données."}
+    source: {name: "FPSOT capability specification, CAP-001; French form approved by the lead on 2026-12-25", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-24"}
   - id: card-data
     kind: term
     en: {full: "card data", definition: "The card number, the security code, the expiry date, the track data and the PIN of a payment card."}
@@ -781,6 +801,11 @@ terms:
     en: {full: "conformity window", definition: "The period after a works-completed declaration within which a body may contest the conformity of the works, where a profile gives one."}
     fr: {full: "fenêtre de conformité", definition: "Période après une déclaration d’achèvement des travaux pendant laquelle un organisme peut contester la conformité des travaux, quand un profil en donne une."}
     source: {name: "FPSOT permits specification, PRM-039; after the French délai de récolement, read in a reproduction, to be verified", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
+  - id: consumer-type
+    kind: term
+    en: {full: "consumer type", definition: "A public type of a capability that an adopter only calls."}
+    fr: {full: "type consommateur", definition: "Type public d’une capacité qu’un adoptant ne fait qu’appeler."}
+    source: {name: "FPSOT capability specification, CAP-207; French form approved by the lead on 2026-12-25", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-24"}
   - id: content-security-policy
     kind: term
     en: {full: "content security policy", definition: "A response header that tells the browser which sources of scripts, styles and other content a page may use."}
@@ -871,6 +896,11 @@ terms:
     en: {full: "deploying body", definition: "The public body that answers for a system that it runs, such as the decisions of a decision type or the payments of its fees."}
     fr: {full: "organisme responsable", definition: "Organisme public qui répond d’un système qu’il exploite, comme les décisions d’un type de décision ou les paiements de ses frais."}
     source: {name: "Broader definition proposed by the FPSOT fees specification, FEE-002 and FEE-082, to replace the one of the decisions specification; same French form", url: "https://github.com/fpsot-org/fpsot-spec-fees", checked: "2026-11-21"}
+  - id: deployment-mode
+    kind: term
+    en: {full: "deployment mode", definition: "Whether a capability runs inside the Quarkus application of a body, embedded, or as a separate service that the application calls over the network, remote; fixed per assembly by a build property."}
+    fr: {full: "mode de déploiement", definition: "Façon dont une capacité s’exécute : dans l’application Quarkus d’un organisme, en mode intégré, ou comme service distinct que l’application appelle par le réseau, en mode distant; fixé par assemblage par une propriété de construction."}
+    source: {name: "FPSOT capability specification, CAP-501; French form approved by the lead on 2026-12-25", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-24"}
   - id: derived-state
     kind: term
     en: {full: "derived state", definition: "The state of a register that a replay of its completed filings gives, as of one instant and as recorded at another."}
@@ -971,6 +1001,11 @@ terms:
     en: {full: "extension", definition: "A later date for a clock, with its legal source, who decided it and the notice when the law asks for one."}
     fr: {full: "prolongation", definition: "Date plus tardive pour un décompte, avec sa source juridique, la personne qui l’a décidée et l’avis quand la loi en exige un."}
     source: {name: "FPSOT case specification, CAS-063; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
+  - id: extension-capability-name
+    kind: term
+    en: {full: "extension capability name", definition: "The feature that a Quarkus extension declares in quarkus-extension.yaml and provides through the extension-descriptor goal, such as org.fpsot.psc.example; one provider per name in an application, or the build fails. Not a capability in the FPSOT sense."}
+    fr: {full: "nom de capacité d’extension", definition: "Fonctionnalité qu’une extension Quarkus déclare dans quarkus-extension.yaml et fournit par le but extension-descriptor, comme org.fpsot.psc.example; un fournisseur par nom dans une application, sinon la construction échoue. Pas une capacité au sens de la FPSOT."}
+    source: {name: "FPSOT capability specification, CAP-105; after the Quarkus capabilities guide; French form approved by the lead on 2026-12-25", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-25"}
   - id: extract
     kind: term
     en: {full: "extract", definition: "A sealed record of what a register shows about a subject, as of one instant and as recorded at another."}
@@ -1361,6 +1396,11 @@ terms:
     en: {full: "open data", definition: "Data that a body publishes under an open license for anyone to reuse, as a declared export of an FPSOT specification."}
     fr: {full: "données ouvertes", definition: "Données qu’un organisme publie sous une licence ouverte pour que quiconque les réutilise, comme exportation déclarée d’une spécification FPSOT."}
     source: {name: "Données Québec, lignes directrices sur la diffusion de données ouvertes; FPSOT integrations specification, INT-090", url: "https://www.donneesquebec.ca/lignes-directrices-sur-la-diffusion-de-donnees-ouvertes/", checked: "2026-12-12"}
+  - id: open-source-software-steward
+    kind: term
+    en: {full: "open-source software steward", definition: "A legal person, other than a manufacturer, that provides sustained support for free and open-source software products intended for commercial activities, under Article 3 of Regulation (EU) 2024/2847."}
+    fr: {full: "gestionnaire de logiciels libres", definition: "Personne morale, autre qu’un fabricant, qui soutient de façon durable des produits logiciels libres destinés à des activités commerciales, selon l’article 3 du règlement (UE) 2024/2847."}
+    source: {name: "Regulation (EU) 2024/2847, Article 3(14); the French of EUR-Lex to verify, see decision 11", url: "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng", checked: "2026-12-24"}
   - id: open311-facade
     kind: term
     en: {full: "Open311 facade", definition: "An interface that serves service requests in the form of Open311 GeoReport v2, mapped from the records of the service."}
@@ -1371,6 +1411,16 @@ terms:
     en: {full: "opposability", definition: "The quality of a registered fact that a party can rely on against third parties."}
     fr: {full: "opposabilité", definition: "Qualité d’un fait inscrit qu’une partie peut faire valoir contre les tiers."}
     source: {name: "Civil Code of Québec, opposable aux tiers, for the French form, to be verified", url: "https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991", checked: "2026-11-18"}
+  - id: outbox
+    kind: term
+    en: {full: "outbox", definition: "A table written in the transaction of a port operation, from which an event leaves the process; at most one per application."}
+    fr: {full: "boîte d’envoi", definition: "Table écrite dans la transaction d’une opération de port, d’où un événement quitte le processus; au plus une par application."}
+    source: {name: "FPSOT capability specification, CAP-410 and CAP-500; French form approved by the lead on 2026-12-25", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-24"}
+  - id: override-route
+    kind: term
+    en: {full: "override route", definition: "One of the two ways an adopter replaces a default of a capability: any bean of the same type makes the default back off, or a selected alternative with a priority takes over."}
+    fr: {full: "voie de remplacement", definition: "L’une des deux façons dont un adoptant remplace une valeur par défaut d’une capacité : tout bean du même type fait s’effacer la valeur par défaut, ou une alternative sélectionnée avec une priorité l’emporte."}
+    source: {name: "FPSOT capability specification, CAP-201; French form approved by the lead on 2026-12-25", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-24"}
   - id: owner-group
     kind: term
     en: {full: "owner group", definition: "A group of parties that holds an interest in an asset, alone, jointly or in common with other groups."}
@@ -1456,6 +1506,11 @@ terms:
     en: {full: "point source", definition: "How the point of a subject was obtained: parcel centroid, address point, street segment, building footprint or placed by staff."}
     fr: {full: "méthode de géolocalisation", definition: "Façon dont le point d’un emplacement visé a été obtenu : centroïde de la parcelle, point d’adresse, tronçon de rue, empreinte du bâtiment ou placé par le personnel."}
     source: {name: "FPSOT permits specification, PRM-042; French form after the open data of Montréal; French form approved by the lead on 2026-12-11", url: "https://donnees.montreal.ca/api/3/action/package_show?id=permis-construction", checked: "2026-12-10"}
+  - id: port
+    kind: term
+    en: {full: "port", definition: "A Java interface of the api module of a capability that a local adapter and a remote adapter both implement, each operation owning its transaction."}
+    fr: {full: "port", definition: "Interface Java du module api d’une capacité qu’un adaptateur local et un adaptateur distant implémentent tous deux, chaque opération possédant sa transaction."}
+    source: {name: "FPSOT capability specification, CAP-500; French form approved by the lead on 2026-12-25", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-24"}
   - id: pothole
     kind: term
     en: {full: "pothole", definition: "A hole in the surface of a road."}
@@ -1506,6 +1561,11 @@ terms:
     en: {full: "provider notification", definition: "A signed message that a payment provider sends to tell a body that an object changed, often called a webhook."}
     fr: {full: "avis du fournisseur", definition: "Message signé qu’un fournisseur de paiement envoie pour informer un organisme qu’un objet a changé, souvent appelé webhook."}
     source: {name: "FPSOT fees specification, FEE-070 to FEE-072; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-fees", checked: "2026-11-21"}
+  - id: provider-type
+    kind: term
+    en: {full: "provider type", definition: "A public type of a capability that an adopter implements, such as a rule interface, a port or an SPI; an abstract method added to it is a major change."}
+    fr: {full: "type fournisseur", definition: "Type public d’une capacité qu’un adoptant implémente, comme une interface de règle, un port ou une SPI; une méthode abstraite qui s’y ajoute est un changement majeur."}
+    source: {name: "FPSOT capability specification, CAP-207; after the OSGi provider and consumer notions; French form approved by the lead on 2026-12-25", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-24"}
   - id: public-name
     kind: term
     en: {full: "public name", definition: "The neutral name of a service point, which names no program, and which reminders, calendar exports and public displays use."}
@@ -1526,6 +1586,11 @@ terms:
     en: {full: "publicity regime", definition: "Who may see a register: everyone, everyone with exceptions, people who meet a condition, or no one outside the body."}
     fr: {full: "régime de publicité", definition: "Qui peut voir un registre : tout le monde, tout le monde avec des exceptions, les personnes qui remplissent une condition, ou personne hors de l’organisme."}
     source: {name: "FPSOT registry specification, REG-012; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-11-18"}
+  - id: quarkus-extension
+    kind: term
+    en: {full: "Quarkus extension", definition: "A runtime module and a deployment module that Quarkus wires into an application at build time; distinct from a clock extension."}
+    fr: {full: "extension Quarkus", definition: "Module d’exécution et module de déploiement que Quarkus intègre à une application au moment de la construction; distincte d’une prolongation de décompte."}
+    source: {name: "FPSOT capability specification, CAP-100, after COD-201; distinct from the term extension of CAS-063; French form approved by the lead on 2026-12-25", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-24"}
   - id: queue
     kind: term
     en: {full: "queue", definition: "The ordered set of tickets of one service point that staff call, with its priority classes and its rules of order."}
@@ -1576,6 +1641,11 @@ terms:
     en: {full: "redaction", definition: "The removal of a protected part from a copy of a document, with its basis and its author, while the original stays whole."}
     fr: {full: "caviardage", definition: "Retrait d’une partie protégée d’une copie d’un document, avec son motif et son auteur, pendant que l’original reste entier."}
     source: {name: "FPSOT case specification, CAS-074; French form approved by the lead on 2026-12-08", url: "https://github.com/fpsot-org/fpsot-spec-case", checked: "2026-12-08"}
+  - id: reference-assembly
+    kind: term
+    en: {full: "reference assembly", definition: "The app module of a capability, which composes every block of the capability and is the target of its conformance and integration tests, never a product."}
+    fr: {full: "assemblage de référence", definition: "Module app d’une capacité, qui compose chaque bloc de la capacité et sert de cible à ses tests de conformité et d’intégration, jamais un produit."}
+    source: {name: "FPSOT capability specification, CAP-308; French form approved by the lead on 2026-12-25", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-24"}
   - id: reference-number
     kind: term
     en: {full: "reference number", definition: "The random number that an applicant quotes for an application file, with a check character, which tells nothing about the person or the matter."}
