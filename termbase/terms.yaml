@@ -606,6 +606,11 @@ terms:
     en: {full: "authorization engine", definition: "A service that decides whether a subject may take an action on a resource, from policies and relationships, and returns the decision to the service that asks."}
     fr: {full: "moteur d'autorisation", definition: "Service qui décide si un sujet peut faire une action sur une ressource, à partir de politiques et de relations, et qui rend la décision au service qui la demande."}
     source: {name: "OpenID AuthZEN Authorization API 1.0 (policy decision point; English); no GDT or TERMIUM Plus record found, French built on the GDT term autorisation", url: "https://openid.net/specs/authorization-api-1_0-final.html", checked: "2026-11-10"}
+  - id: back-off
+    kind: term
+    en: {full: "back-off", definition: "Route by which a default of a capability gives way to an ordinary bean of the same type."}
+    fr: {full: "effacement", definition: "Voie par laquelle une valeur par défaut d’une capacité s’efface devant un bean ordinaire du même type."}
+    source: {name: "FPSOT capability specification, CAP-201 and CAP-202; French form from the registry repository (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-30"}
   - id: batch-review
     kind: term
     en: {full: "batch review", definition: "A search for every case that a rule version, a decision type or a defect touched, with one review task for each case found, in a new linked review case when a decision record decided it."}
@@ -616,6 +621,11 @@ terms:
     en: {full: "beneficial owner", definition: "A person who in the end owns or controls a business, as a register of beneficial owners records them."}
     fr: {full: "bénéficiaire effectif", definition: "Personne qui, au bout du compte, possède ou contrôle une entreprise, telle qu’un registre des bénéficiaires l’inscrit."}
     source: {name: "French law uses bénéficiaire effectif; Québec uses bénéficiaire ultime. Both to confirm", url: "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/demarrer-entreprise/immatriculer-constituer-entreprise/nouvelles-obligations-transparence", checked: "2026-11-18"}
+  - id: bill-of-materials
+    kind: term
+    en: {full: "bill of materials", definition: "A Maven POM that fixes the versions of a set of artifacts, which an adopter imports."}
+    fr: {full: "nomenclature", definition: "POM Maven qui fixe les versions d’un ensemble d’artefacts, qu’un adoptant importe."}
+    source: {name: "FPSOT capability specification, CAP-300 and CAP-302; the software bill of materials is the separate entry sbom (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-30"}
   - id: block
     kind: term
     en: {full: "block", definition: "One module of a capability, a Quarkus extension or a plain-Java module, that an adopter takes or leaves on its own."}
@@ -636,6 +646,16 @@ terms:
     en: {full: "buffer", definition: "Busy time of the resources before or after a slot, which no booking takes."}
     fr: {full: "marge", definition: "Temps occupé des ressources avant ou après une plage horaire, qu’aucun rendez-vous ne prend."}
     source: {name: "FPSOT appointments specification, APT-022; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: build-record
+    kind: term
+    en: {full: "build record", definition: "The published account of a native build, with its arguments, its counts, its durations and its outcome."}
+    fr: {full: "compte rendu de construction", definition: "Relevé publié d’une construction native, avec ses arguments, ses comptes, ses durées et son résultat."}
+    source: {name: "FPSOT capability specification, CAP-606 (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-30"}
+  - id: business-record
+    kind: term
+    en: {full: "business record", definition: "A record that a component keeps of one business step, apart from its technical logs."}
+    fr: {full: "enregistrement d’affaires", definition: "Enregistrement qu’un composant garde d’une étape d’affaires, à part de ses journaux techniques."}
+    source: {name: "FPSOT observability specification, OBS-070 and OBS-082; French form as in the observability specification (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-observability", checked: "2026-12-30"}
   - id: calendar-export
     kind: term
     en: {full: "calendar export", definition: "An iCalendar file of one booking, with a stable UID and a SEQUENCE that grows with each change."}
@@ -701,6 +721,11 @@ terms:
     en: {full: "checkpoint", definition: "A short signed statement of the size and the root hash of a transparency log at one moment."}
     fr: {full: "point de contrôle", definition: "Court énoncé signé de la taille et du condensé racine d'un journal de transparence à un moment donné."}
     source: {name: "C2SP tlog-checkpoint v1.1.0; the French form follows fpsot-spec-observability (no GDT record found for this sense)", url: "https://github.com/C2SP/C2SP/blob/b2dd9892338af7009733a4575a6da05811ffae6c/tlog-checkpoint.md", checked: "2026-11-11"}
+  - id: circuit-breaker
+    kind: term
+    en: {full: "circuit breaker", definition: "A guard on a remote call that stops sending calls for a while after repeated failures."}
+    fr: {full: "disjoncteur", definition: "Garde d’un appel distant qui cesse d’envoyer des appels pendant un moment après des échecs répétés."}
+    source: {name: "Quarkus, SmallRye Fault Tolerance guide (GDT not read, the site refused automated access)", url: "https://quarkus.io/guides/smallrye-fault-tolerance", checked: "2026-12-30"}
   - id: civil-registration
     kind: term
     en: {full: "civil registration", definition: "The recording of births, deaths and other vital events by a registrar, which an adapter notifies, receives triggers from or reads."}
@@ -766,6 +791,11 @@ terms:
     en: {full: "commitment", definition: "The salted hash of a sealed filing, which is its entry in the transparency log."}
     fr: {full: "condensé salé", definition: "Condensé salé d’une déclaration cachetée, qui est son entrée dans le journal de transparence."}
     source: {name: "FPSOT registry specification, REG-031, after LOG-031; French form as in the signed records specification, to confirm", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-11-18"}
+  - id: completion
+    kind: term
+    en: {full: "completion", definition: "The instant at which a register finishes a filing and writes its versions, which tells when it knew."}
+    fr: {full: "achèvement", definition: "Instant où un registre termine une déclaration et écrit ses versions, qui dit quand il savait."}
+    source: {name: "FPSOT registry specification, REG-024 and REG-043; French form from the registry repository (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-12-30"}
   - id: condition-clause
     kind: term
     en: {full: "condition clause", definition: "A reusable condition text with its reason, its legal basis and the body that maintains it, which a decision may attach to a permit."}
@@ -1066,6 +1096,16 @@ terms:
     en: {full: "finding", definition: "One problem that a linter or an analyzer reports at one place in the code."}
     fr: {full: "constat", definition: "Problème qu’un analyseur signale à un endroit du code."}
     source: {name: "FPSOT code specification, COD-010; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-code", checked: "2026-11-18"}
+  - id: fixture-data
+    kind: term
+    en: {full: "fixture data", definition: "The files of a specification that hold the sample inputs and expected outputs on which tests run."}
+    fr: {full: "jeu d’essai", definition: "Fichiers d’une spécification qui contiennent les entrées types et les résultats attendus sur lesquels les tests s’exécutent."}
+    source: {name: "FPSOT testing specification (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-testing", checked: "2026-12-30"}
+  - id: fixture-stand-in
+    kind: term
+    en: {full: "fixture stand-in", definition: "A simple component that takes the place of a real provider in the test build, without its guarantees."}
+    fr: {full: "substitut d’essai", definition: "Composant simple qui prend la place d’un vrai fournisseur dans la construction d’essai, sans ses garanties."}
+    source: {name: "ISTQB Glossary 4.8.1, test double; see the entry test-double (GDT not read, the site refused automated access)", url: "https://glossary.istqb.org/en_US/term/test-double", checked: "2026-12-30"}
   - id: follower
     kind: term
     en: {full: "follower", definition: "A person who chose to receive the notices of an issue, with consent and a contact."}
@@ -1296,6 +1336,11 @@ terms:
     en: {full: "log series", definition: "The log that holds the commitments of the filings of one register and nothing else, cut into yearly shards."}
     fr: {full: "série de journal", definition: "Journal qui contient les condensés salés des déclarations d’un seul registre et rien d’autre, divisé en tranches annuelles."}
     source: {name: "FPSOT registry specification, REG-031, after LOG-032 and LOG-035; French form to confirm", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-11-18"}
+  - id: log-shard
+    kind: term
+    en: {full: "log shard", definition: "One yearly part of a transparency log, with its own checkpoint, named by its domain, its register and its year."}
+    fr: {full: "tranche du journal", definition: "Partie annuelle d’un journal de transparence, avec son point de contrôle, nommée par son domaine, son registre et son année."}
+    source: {name: "FPSOT log specification, LOG-040; the entry log-series names the yearly shards (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-log", checked: "2026-12-30"}
   - id: long-term-support
     kind: term
     en: {full: "long-term support", definition: "A release line that its publisher fixes for a stated, longer period than other releases."}
@@ -1326,11 +1371,21 @@ terms:
     en: {full: "manage page", definition: "A page on a domain of the body, with no secret in its address, that asks for the reference with a second factor, or a sign-in, before it opens a booking."}
     fr: {full: "page de gestion", definition: "Page sur un domaine de l’organisme, sans secret dans son adresse, qui demande le numéro avec un second facteur, ou une connexion, avant d’ouvrir un rendez-vous."}
     source: {name: "FPSOT appointments specification, APT-073 and APT-074; French form approved by the lead on 2026-12-05", url: "https://github.com/fpsot-org/fpsot-spec-appointments", checked: "2026-12-05"}
+  - id: management-interface
+    kind: term
+    en: {full: "management interface", definition: "The separate Quarkus server, on port 9000 by default, that carries the operational endpoints such as health and metrics."}
+    fr: {full: "interface de gestion", definition: "Serveur Quarkus distinct, sur le port 9000 par défaut, qui porte les points d’accès d’exploitation, santé et métriques."}
+    source: {name: "Quarkus, management interface reference; FPSOT capability specification, CAP-405 (GDT not read, the site refused automated access)", url: "https://quarkus.io/guides/management-interface-reference", checked: "2026-12-30"}
   - id: merge
     kind: term
     en: {full: "merge", definition: "The act of a person who moves every request of an issue to another issue of the same condition, and closes the first as a duplicate without deleting anything."}
     fr: {full: "fusion", definition: "Acte d’une personne qui déplace chaque requête d’un problème signalé vers un autre problème signalé de la même situation, et ferme le premier comme doublon sans rien supprimer."}
     source: {name: "FPSOT service requests specification, SRQ-037; French form approved by the lead on 2026-12-10", url: "https://github.com/fpsot-org/fpsot-spec-service-requests", checked: "2026-12-09"}
+  - id: message-broker
+    kind: term
+    en: {full: "message broker", definition: "A separate server that receives messages from a producer and delivers them to consumers."}
+    fr: {full: "courtier de messages", definition: "Serveur distinct qui reçoit les messages d’un producteur et les remet à des consommateurs."}
+    source: {name: "FPSOT capability specification, CAP-410, where the outbox replaces a direct write to a broker (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-30"}
   - id: milestone
     kind: term
     en: {full: "milestone", definition: "A dated fact of a case, apart from its state, such as a complete file or a hearing held."}
@@ -1346,6 +1401,11 @@ terms:
     en: {full: "mirror", definition: "A party that keeps and serves a full copy of a transparency log, so that the log outlives its operator."}
     fr: {full: "miroir", definition: "Partie qui conserve et diffuse une copie complète d'un journal de transparence, pour que le journal survive à son exploitant."}
     source: {name: "C2SP tlog-mirror v0.1.0; Grand dictionnaire terminologique, site miroir; French form set by the FPSOT French review of 2026-11-11", url: "https://github.com/C2SP/C2SP/blob/b2dd9892338af7009733a4575a6da05811ffae6c/tlog-mirror.md", checked: "2026-11-11"}
+  - id: module-matrix
+    kind: term
+    en: {full: "module matrix", definition: "The generated table of the modules of a capability, with their kind, artifact id, status and native support."}
+    fr: {full: "matrice des modules", definition: "Table générée des modules d’une capacité, avec leur type, leur identifiant d’artefact, leur statut et leur prise en charge native."}
+    source: {name: "FPSOT capability specification, CAP-800 (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-30"}
   - id: monitor
     kind: term
     en: {full: "monitor", definition: "A party that reads every entry of a transparency log and compares it with what the issuer meant to publish."}
@@ -1413,8 +1473,8 @@ terms:
     source: {name: "Civil Code of Québec, opposable aux tiers, for the French form, to be verified", url: "https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991", checked: "2026-11-18"}
   - id: outbox
     kind: term
-    en: {full: "outbox", definition: "A table written in the transaction of a port operation, from which an event leaves the process; at most one per application."}
-    fr: {full: "boîte d’envoi", definition: "Table écrite dans la transaction d’une opération de port, d’où un événement quitte le processus; au plus une par application."}
+    en: {full: "outbox", definition: "A table written in the transaction of a port operation, from which an event leaves the process; at most one per capability."}
+    fr: {full: "boîte d’envoi", definition: "Table écrite dans la transaction d’une opération de port, d’où un événement quitte le processus; au plus une par capacité."}
     source: {name: "FPSOT capability specification, CAP-410 and CAP-500; French form approved by the lead on 2026-12-25", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-24"}
   - id: override-route
     kind: term
@@ -1551,6 +1611,11 @@ terms:
     en: {full: "progressive enhancement", definition: "Building a page that works in plain HTML first, then adding styles and scripts that improve it where they run."}
     fr: {full: "amélioration progressive", definition: "Façon de construire une page qui fonctionne d’abord en HTML simple, puis d’ajouter des styles et des scripts qui l’améliorent là où ils s’exécutent."}
     source: {name: "GOV.UK Service Manual; French form to confirm", url: "https://www.gov.uk/service-manual/technology/using-progressive-enhancement", checked: "2026-11-18"}
+  - id: proof-of-concept
+    kind: term
+    en: {full: "proof of concept", definition: "A first real composition built to show that a design holds, with a report of what it found."}
+    fr: {full: "preuve de concept", definition: "Première composition réelle construite pour montrer qu’une conception tient, avec un rapport de ses constats."}
+    source: {name: "FPSOT capability specification, CAP-903 (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-30"}
   - id: provider-adapter
     kind: term
     en: {full: "provider adapter", definition: "The component that links a fee engine to one payment provider, and maps the statuses of the provider onto those of the specification."}
@@ -1591,6 +1656,11 @@ terms:
     en: {full: "Quarkus extension", definition: "A runtime module and a deployment module that Quarkus wires into an application at build time; distinct from a clock extension."}
     fr: {full: "extension Quarkus", definition: "Module d’exécution et module de déploiement que Quarkus intègre à une application au moment de la construction; distincte d’une prolongation de décompte."}
     source: {name: "FPSOT capability specification, CAP-100, after COD-201; distinct from the term extension of CAS-063; French form approved by the lead on 2026-12-25", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-24"}
+  - id: quarkus-stream
+    kind: term
+    en: {full: "Quarkus stream", definition: "A line of Quarkus releases that receives fixes together, which a release of a capability names and follows."}
+    fr: {full: "flux Quarkus", definition: "Lignée de versions de Quarkus qui reçoit les correctifs ensemble, qu’une version d’une capacité nomme et suit."}
+    source: {name: "FPSOT capability specification, CAP-703 (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-30"}
   - id: queue
     kind: term
     en: {full: "queue", definition: "The ordered set of tickets of one service point that staff call, with its priority classes and its rules of order."}
@@ -1606,6 +1676,11 @@ terms:
     en: {full: "read adapter", definition: "An adapter that reads form descriptors and submissions at a product into form definitions and sealed answers, and writes nothing to the product."}
     fr: {full: "adaptateur en lecture", definition: "Adaptateur qui lit les descripteurs de formulaire et les soumissions chez un produit en définitions de formulaire et en réponses scellées, et n’écrit rien dans le produit."}
     source: {name: "FPSOT integrations specification, INT-040; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
+  - id: readiness-check
+    kind: term
+    en: {full: "readiness check", definition: "A named check of the readiness probe that reports whether a service can take requests."}
+    fr: {full: "vérification de disponibilité", definition: "Vérification nommée de la sonde de disponibilité qui indique si un service peut recevoir des demandes."}
+    source: {name: "Quarkus, SmallRye Health guide; FPSOT capability specification, CAP-608 (GDT not read, the site refused automated access)", url: "https://quarkus.io/guides/smallrye-health", checked: "2026-12-30"}
   - id: reason-code
     kind: term
     en: {full: "reason code", definition: "The code of a concept of a reason scheme that names one factor of a decision."}
@@ -1781,6 +1856,11 @@ terms:
     en: {full: "routing rule", definition: "Published data that says which unit takes the issues of a category in an area."}
     fr: {full: "règle d’acheminement", definition: "Données publiées qui disent quelle unité prend les problèmes signalés d’une catégorie dans un secteur."}
     source: {name: "FPSOT service requests specification, SRQ-050; French form approved by the lead on 2026-12-10", url: "https://github.com/fpsot-org/fpsot-spec-service-requests", checked: "2026-12-09"}
+  - id: row
+    kind: term
+    en: {full: "row", definition: "One stored version of a fact in a bitemporal table of a register, with its two times."}
+    fr: {full: "ligne", definition: "Version stockée d’un fait dans une table bitemporelle d’un registre, avec ses deux temps."}
+    source: {name: "FPSOT registry specification, REG-043; French form from the registry repository (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-12-30"}
   - id: rule-provider
     kind: term
     en: {full: "rule provider", definition: "Software that implements the rules of one decision type behind the decision contract."}
@@ -1796,6 +1876,11 @@ terms:
     en: {full: "rules as code", definition: "The practice of writing the rules of a law or a policy as code that a machine can run, next to the legal text."}
     fr: {full: "règles sous forme de code", definition: "Pratique qui consiste à rédiger les règles d'une loi ou d'une politique sous forme de code exécutable par une machine, à côté du texte juridique."}
     source: {name: "OECD, Cracking the Code (2020), for the English form; French form to confirm", url: "https://www.oecd.org/en/publications/cracking-the-code_3afe6ba5-en.html", checked: "2026-11-15"}
+  - id: runtime-module
+    kind: term
+    en: {full: "runtime module", definition: "The module of a capability that holds its Quarkus runtime code and its defaults."}
+    fr: {full: "module d’exécution", definition: "Module d’une capacité qui contient son code d’exécution Quarkus et ses valeurs par défaut."}
+    source: {name: "FPSOT capability specification, CAP-100 and CAP-507 (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-30"}
   - id: seal
     kind: term
     en: {full: "seal", definition: "An advanced electronic signature that an organization applies as an organization, to prove that it issued a record and that nobody changed it since."}
@@ -1901,6 +1986,11 @@ terms:
     en: {full: "streetlight", definition: "A lamp on a post that lights a street."}
     fr: {full: "réverbère", definition: "Appareil d’éclairage sur un poteau qui éclaire une rue."}
     source: {name: "Grand dictionnaire terminologique, réverbère (English: street lamp, street light); lampadaire is a floor lamp in the GDT", url: "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17035494/reverbere", checked: "2026-12-08"}
+  - id: stub
+    kind: term
+    en: {full: "stub", definition: "A component that returns canned answers in place of a real service, such as a decision service."}
+    fr: {full: "bouchon", definition: "Composant qui renvoie des réponses préparées à la place d’un vrai service, comme un service de décision."}
+    source: {name: "ISTQB Glossary 4.8.1, test double; see the entry test-double (GDT not read, the site refused automated access)", url: "https://glossary.istqb.org/en_US/term/test-double", checked: "2026-12-30"}
   - id: style-edition
     kind: term
     en: {full: "style edition", definition: "A named set of formatters and linters, with their versions and settings, that a project adopts as a whole."}
@@ -1911,6 +2001,11 @@ terms:
     en: {full: "supervisor override", definition: "The recorded decision of a supervisor to let a stage pass while a prerequisite stage has not passed, with its reason."}
     fr: {full: "dérogation du superviseur", definition: "Décision consignée d’un superviseur de laisser une étape réussir alors qu’une étape préalable n’est pas réussie, avec son motif."}
     source: {name: "FPSOT permits specification, PRM-072; French form approved by the lead on 2026-12-11", url: "https://github.com/fpsot-org/fpsot-spec-permits", checked: "2026-12-11"}
+  - id: support-matrix
+    kind: term
+    en: {full: "support matrix", definition: "The published table of the JVM and native support of each module of a capability release."}
+    fr: {full: "matrice de soutien", definition: "Table publiée du soutien JVM et natif de chaque module d’une version d’une capacité."}
+    source: {name: "FPSOT capability specification, CAP-904 (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-30"}
   - id: suspension
     kind: term
     en: {full: "suspension", definition: "A stop of a clock for a while, with its reason, its cause and the notice sent, which pauses or restarts the clock as its case type says."}
@@ -1921,16 +2016,31 @@ terms:
     en: {full: "system of record", definition: "The FPSOT service that keeps the record a sibling rule requires, such as the notification record or the sealed answers, which no outside product holds alone."}
     fr: {full: "système de référence", definition: "Service FPSOT qui garde l’enregistrement qu’une règle sœur exige, comme l’enregistrement de notification ou les réponses scellées, qu’aucun produit externe ne détient seul."}
     source: {name: "FPSOT integrations specification, INT-010; Québec usage; French form approved by the lead on 2026-12-14", url: "https://github.com/fpsot-org/fpsot-spec-integrations", checked: "2026-12-13"}
+  - id: take-over
+    kind: term
+    en: {full: "take-over", definition: "Route by which an adopter bean annotated with an alternative and a priority replaces a default of a capability."}
+    fr: {full: "prise de relais", definition: "Voie par laquelle un bean de l’adoptant annoté d’une alternative et d’une priorité remplace une valeur par défaut d’une capacité."}
+    source: {name: "FPSOT capability specification, CAP-201 and CAP-202; French form from the registry repository (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-capability", checked: "2026-12-30"}
   - id: tenancy
     kind: term
     en: {full: "tenancy", definition: "How an owner group holds its interest: sole, joint or in common."}
     fr: {full: "mode de détention", definition: "Façon dont un groupe de propriétaires détient son intérêt : seul, conjointement ou en commun."}
     source: {name: "FPSOT registry specification, REG-053; French form to confirm. Common law French uses tenance conjointe and tenance commune; Québec civil law speaks of indivision, which is not the same concept", url: "https://github.com/fpsot-org/fpsot-spec-registry", checked: "2026-11-18"}
+  - id: test-clock
+    kind: term
+    en: {full: "test clock", definition: "A clock of the test build that tests set, so that each step runs at a chosen instant."}
+    fr: {full: "horloge d’essai", definition: "Horloge de la construction d’essai que les tests règlent, pour que chaque étape s’exécute à un instant choisi."}
+    source: {name: "FPSOT testing specification, TST-029; not the deadline clock of the entry clock (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-testing", checked: "2026-12-30"}
   - id: test-double
     kind: term
     en: {full: "test double", definition: "A component that stands in for a real dependency during a test, such as a component that returns fixed answers."}
     fr: {full: "doublure de test", definition: "Composant qui remplace une dépendance réelle pendant un test, par exemple un composant qui renvoie des réponses fixes."}
     source: {name: "ISTQB Glossary 4.8.1, test double (no GDT record found)", url: "https://glossary.istqb.org/en_US/term/test-double", checked: "2026-11-08"}
+  - id: test-fixture
+    kind: term
+    en: {full: "test fixture", definition: "An endpoint that exists only in the test build, to set up or read what a test needs."}
+    fr: {full: "montage d’essai", definition: "Point d’accès qui n’existe que dans la construction d’essai, pour préparer ou lire ce qu’un test exige."}
+    source: {name: "FPSOT testing specification (GDT not read, the site refused automated access)", url: "https://github.com/fpsot-org/fpsot-spec-testing", checked: "2026-12-30"}
   - id: third-party-inspector
     kind: term
     en: {full: "third-party inspector", definition: "A registered agency or a professional, not the body, who inspects a stage and gives an attestation."}
