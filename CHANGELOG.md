@@ -6,6 +6,14 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+### Added
+
+- The terms of the registry capability (22 terms): back-off, take-over, bill of materials, build record, business record, circuit breaker, completion, fixture data, fixture stand-in, log shard, management interface, message broker, module matrix, proof of concept, Quarkus stream, readiness check, row, runtime module, stub, support matrix, test clock and test fixture.
+
+### Changed
+
+- The outbox now allows at most one per capability, not one per application, in English and in French.
+
 ## [0.2.19] - 2026-12-25
 
 ### Added
